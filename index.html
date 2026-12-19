@@ -473,7 +473,7 @@
       <div class="flex items-center gap-2">
         <span class="font-bold text-white">HypnoFlicks<span class="text-hypno-violetSoft">.com</span></span>
         <span>&bull;</span>
-        <span id="footerCatalogStats">25 entries in local catalog</span>
+        <span id="footerCatalogStats">26 entries in local catalog</span>
       </div>
       <div>
         Catalog data &amp; Watchlist are saved locally in your browser. Use <span class="text-slate-200 font-semibold">Tools / CSV</span> to auto-fetch posters or back up.
@@ -719,7 +719,7 @@
         <div class="p-4 rounded-xl bg-obsidian-bg/70 border border-obsidian-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h3 class="text-sm font-bold text-white">Export Current Catalog</h3>
-            <p class="text-xs text-slate-400 mt-0.5">Download all <span id="csvExportCount" class="text-white font-semibold">25</span> movies (including poster URLs) as <code class="text-hypno-violetSoft">hypnoflicks_movies.csv</code>.</p>
+            <p class="text-xs text-slate-400 mt-0.5">Download all <span id="csvExportCount" class="text-white font-semibold">26</span> movies (including poster URLs) as <code class="text-hypno-violetSoft">hypnoflicks_movies.csv</code>.</p>
           </div>
           <button id="exportCsvBtn" type="button" class="px-4 py-2 rounded-xl bg-hypno-violet hover:bg-violet-500 text-white text-xs font-semibold transition-colors shrink-0">
             Download CSV
@@ -755,7 +755,7 @@
         <!-- Reset Default Data Section -->
         <div class="pt-4 border-t border-obsidian-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div class="text-xs text-slate-400">
-            Want a fresh start? Restore the original 25-movie catalog.
+            Want a fresh start? Restore the built-in 26-movie catalog.
           </div>
           <button
             id="resetDefaultDataBtn"
@@ -803,12 +803,12 @@
     (() => {
       'use strict';
 
-      const STORAGE_KEY = 'trancedb_movies_v4';
+      const STORAGE_KEY = 'hypnoflicks_movies_v6';
       const WATCHLIST_KEY = 'trancedb_watchlist_v1';
       const TMDB_KEY_STORAGE = 'hypnoflicks_tmdb_key';
 
       /* =====================================================================
-         1. SCHEMA HEADERS (EXACT 23 COLUMNS) & DEFAULT 25-MOVIE DATASET
+         1. SCHEMA HEADERS (EXACT 23 COLUMNS) & DEFAULT 26-MOVIE DATASET
          ===================================================================== */
       const CSV_HEADERS = [
         'title',
@@ -861,7 +861,7 @@
           trope_markers: ['Hypnotist Gets Hypnotized'],
           watch_links: 'https://archive.org',
           streaming_platforms: ['Internet Archive', 'YouTube'],
-          poster_url: ''
+          poster_url: 'https://m.media-amazon.com/images/M/MV5BMGE1NmE1NDUtMmI0NS00MjBjLWIxNGQtMWMxNDY4MzQ4MGE3XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg'
         },
         {
           id: 2,
@@ -870,7 +870,7 @@
           release_year: 1920,
           decade: '1920s',
           imdb_id: 'tt0010323',
-          tmdb_id: '',
+          tmdb_id: '234',
           genres: ['Horror', 'Mystery', 'Silent'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -887,7 +887,7 @@
           trope_markers: ['Blank Stare / Zombie Walk'],
           watch_links: 'https://archive.org',
           streaming_platforms: ['Internet Archive', 'Tubi', 'Kanopy', 'Plex'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg'
         },
         {
           id: 3,
@@ -896,7 +896,7 @@
           release_year: 1922,
           decade: '1920s',
           imdb_id: 'tt0013086',
-          tmdb_id: '',
+          tmdb_id: '5998',
           genres: ['Crime', 'Mystery', 'Thriller', 'Silent'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -913,7 +913,7 @@
           trope_markers: ['Blank Stare / Zombie Walk', 'Swirling Eyes VFX'],
           watch_links: 'https://archive.org',
           streaming_platforms: ['Internet Archive', 'Kanopy', 'Tubi'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/giarOpuBw8fRlNejbBbPMlRHz1I.jpg'
         },
         {
           id: 4,
@@ -922,7 +922,7 @@
           release_year: 1931,
           decade: '1930s',
           imdb_id: 'tt0021814',
-          tmdb_id: '',
+          tmdb_id: '138',
           genres: ['Horror', 'Fantasy'],
           adult_flag: false,
           hypnosis_weight: 'Major Subplot',
@@ -939,7 +939,7 @@
           trope_markers: ['Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Peacock', 'Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/ueVSPt7vAba0XScHWTDWS5tNxYX.jpg'
         },
         {
           id: 5,
@@ -948,7 +948,7 @@
           release_year: 1956,
           decade: '1950s',
           imdb_id: 'tt0049751',
-          tmdb_id: '',
+          tmdb_id: '88032',
           genres: ['Horror', 'Sci-Fi'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -965,7 +965,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Hypnotist Gets Hypnotized'],
           watch_links: 'https://tubitv.com',
           streaming_platforms: ['Tubi', 'Plex', 'Prime Video'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/uagNvsdtUX8CPFTb4ASSJXnO4Cu.jpg'
         },
         {
           id: 6,
@@ -974,7 +974,7 @@
           release_year: 1957,
           decade: '1950s',
           imdb_id: 'tt0050530',
-          tmdb_id: '',
+          tmdb_id: '43228',
           genres: ['Horror', 'Sci-Fi'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -991,7 +991,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word'],
           watch_links: '',
           streaming_platforms: ['YouTube', 'Internet Archive'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/hUfeXNAyY9r9Yi8LWRGiBmwJwGU.jpg'
         },
         {
           id: 7,
@@ -1000,7 +1000,7 @@
           release_year: 1960,
           decade: '1960s',
           imdb_id: 'tt0053931',
-          tmdb_id: '',
+          tmdb_id: '43045',
           genres: ['Horror', 'Mystery'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1017,7 +1017,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Tubi', 'Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/vLiWVA0w8uxqA9sPK1NROmJWmz8.jpg'
         },
         {
           id: 8,
@@ -1026,7 +1026,7 @@
           release_year: 1962,
           decade: '1960s',
           imdb_id: 'tt0056218',
-          tmdb_id: '',
+          tmdb_id: '982',
           genres: ['Thriller', 'Drama', 'War'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1043,7 +1043,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Tubi', 'Prime Video', 'Apple TV', 'Kanopy'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/fE0Yjnxnv9JPs11elXha4BEwKTR.jpg'
         },
         {
           id: 9,
@@ -1052,7 +1052,7 @@
           release_year: 1967,
           decade: '1960s',
           imdb_id: 'tt0062291',
-          tmdb_id: '',
+          tmdb_id: '81789',
           genres: ['Horror', 'Sci-Fi'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1069,7 +1069,7 @@
           trope_markers: ['Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Shudder', 'Tubi', 'Prime Video'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/egoqV1SdxLn4jZtvK6hEcCfEOdO.jpg'
         },
         {
           id: 10,
@@ -1078,7 +1078,7 @@
           release_year: 1970,
           decade: '1970s',
           imdb_id: 'tt0066578',
-          tmdb_id: '',
+          tmdb_id: '23506',
           genres: ['Horror'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1095,7 +1095,7 @@
           trope_markers: ['Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Tubi', 'Shudder', 'Plex'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/z8zaRJb0e19jrniGoZoWzwCWTQk.jpg'
         },
         {
           id: 11,
@@ -1121,7 +1121,7 @@
           trope_markers: ['Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Specialty / Adult VOD'],
-          poster_url: ''
+          poster_url: 'https://imgs4cdn.adultempire.com/movie/1904806?w=500&h=700&fit=cover'
         },
         {
           id: 12,
@@ -1130,7 +1130,7 @@
           release_year: 1999,
           decade: '1990s',
           imdb_id: 'tt0151804',
-          tmdb_id: '',
+          tmdb_id: '1542',
           genres: ['Comedy'],
           adult_flag: false,
           hypnosis_weight: 'Major Subplot',
@@ -1147,7 +1147,7 @@
           trope_markers: ['Failed / Backfired Hypnosis'],
           watch_links: '',
           streaming_platforms: ['Hulu', 'Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/iEmTwOkUaLziMQCUZii5wPQBIAO.jpg'
         },
         {
           id: 13,
@@ -1156,7 +1156,7 @@
           release_year: 1999,
           decade: '1990s',
           imdb_id: 'tt0164181',
-          tmdb_id: '',
+          tmdb_id: '11601',
           genres: ['Horror', 'Mystery', 'Thriller'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1173,7 +1173,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Failed / Backfired Hypnosis'],
           watch_links: '',
           streaming_platforms: ['Tubi', 'Plex', 'Prime Video'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/9CyJ5aYF27cITX1WSUTENeP4wBE.jpg'
         },
         {
           id: 14,
@@ -1182,7 +1182,7 @@
           release_year: 2013,
           decade: '2010s',
           imdb_id: 'tt1924429',
-          tmdb_id: '',
+          tmdb_id: '68727',
           genres: ['Crime', 'Drama', 'Mystery', 'Thriller'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1199,7 +1199,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Failed / Backfired Hypnosis'],
           watch_links: '',
           streaming_platforms: ['Hulu', 'Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/rR3F4fIn0JUJa1hlq2focd2W3zH.jpg'
         },
         {
           id: 15,
@@ -1208,7 +1208,7 @@
           release_year: 2017,
           decade: '2010s',
           imdb_id: 'tt5052448',
-          tmdb_id: '',
+          tmdb_id: '419430',
           genres: ['Horror', 'Thriller', 'Mystery'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1225,7 +1225,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Peacock', 'Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/tFXcEccSQMf3lfhfXKSU9iRBpa3.jpg'
         },
         {
           id: 16,
@@ -1234,7 +1234,7 @@
           release_year: 1931,
           decade: '1930s',
           imdb_id: 'tt0022454',
-          tmdb_id: '',
+          tmdb_id: '45803',
           genres: ['Drama', 'Horror', 'Romance'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1251,7 +1251,7 @@
           trope_markers: ['Blank Stare / Zombie Walk', 'Swirling Eyes VFX'],
           watch_links: 'https://archive.org',
           streaming_platforms: ['Internet Archive', 'Tubi', 'Plex'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/jLE87vAc9bqytSZAfU76MmnQdMh.jpg'
         },
         {
           id: 17,
@@ -1260,7 +1260,7 @@
           release_year: 1944,
           decade: '1940s',
           imdb_id: 'tt0037441',
-          tmdb_id: '',
+          tmdb_id: '28359',
           genres: ['Horror', 'Sci-Fi'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1277,7 +1277,7 @@
           trope_markers: ['Blank Stare / Zombie Walk'],
           watch_links: 'https://tubitv.com',
           streaming_platforms: ['Tubi', 'Internet Archive', 'Plex'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/7RF1T9PwnDeqawATpGt05l3wQCE.jpg'
         },
         {
           id: 18,
@@ -1286,7 +1286,7 @@
           release_year: 1945,
           decade: '1940s',
           imdb_id: 'tt0038109',
-          tmdb_id: '',
+          tmdb_id: '4174',
           genres: ['Mystery', 'Thriller', 'Film-Noir'],
           adult_flag: false,
           hypnosis_weight: 'Major Subplot',
@@ -1303,7 +1303,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word'],
           watch_links: '',
           streaming_platforms: ['Prime Video', 'Apple TV', 'Kanopy'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/dPAox7jGScLBvxKLeRptJIBF7v.jpg'
         },
         {
           id: 19,
@@ -1312,7 +1312,7 @@
           release_year: 1955,
           decade: '1950s',
           imdb_id: 'tt0049096',
-          tmdb_id: '',
+          tmdb_id: '11839',
           genres: ['Comedy', 'Adventure', 'Musical'],
           adult_flag: false,
           hypnosis_weight: 'Major Subplot',
@@ -1329,7 +1329,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Failed / Backfired Hypnosis'],
           watch_links: '',
           streaming_platforms: ['Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/pPCOAipDP0sm8SLChpTMBPdCiqB.jpg'
         },
         {
           id: 20,
@@ -1338,7 +1338,7 @@
           release_year: 1959,
           decade: '1950s',
           imdb_id: 'tt0052905',
-          tmdb_id: '',
+          tmdb_id: '11791',
           genres: ['Horror', 'Mystery'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1355,7 +1355,7 @@
           trope_markers: ['Blank Stare / Zombie Walk', 'Post-Hypnotic Trigger Word'],
           watch_links: '',
           streaming_platforms: ['Tubi', 'Prime Video', 'Shudder'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/gJNscfPsBnQRdIjjdrTIHVCRwvY.jpg'
         },
         {
           id: 21,
@@ -1364,7 +1364,7 @@
           release_year: 1964,
           decade: '1960s',
           imdb_id: 'tt0057181',
-          tmdb_id: '',
+          tmdb_id: '31383',
           genres: ['Horror', 'Musical'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1381,7 +1381,7 @@
           trope_markers: ['Blank Stare / Zombie Walk', 'Swirling Eyes VFX'],
           watch_links: '',
           streaming_platforms: ['Tubi', 'Plex', 'YouTube'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/vfXLgQk5s1bzQfWV1LnS8Ch1Sbi.jpg'
         },
         {
           id: 22,
@@ -1390,7 +1390,7 @@
           release_year: 1970,
           decade: '1970s',
           imdb_id: 'tt0066257',
-          tmdb_id: '',
+          tmdb_id: '50979',
           genres: ['Horror', 'Thriller', 'Adult'],
           adult_flag: true,
           hypnosis_weight: 'Central Plot',
@@ -1407,7 +1407,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Specialty / Adult VOD', 'Tubi'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/l7NQsijh5lAz0clSeoj2j5OR1dR.jpg'
         },
         {
           id: 23,
@@ -1416,7 +1416,7 @@
           release_year: 1997,
           decade: '1990s',
           imdb_id: 'tt0123948',
-          tmdb_id: '',
+          tmdb_id: '36095',
           genres: ['Horror', 'Mystery', 'Thriller', 'Crime'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1433,7 +1433,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
           watch_links: '',
           streaming_platforms: ['Kanopy', 'Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/xNVJr9q6AtSbjosS6Ed9YirOkSo.jpg'
         },
         {
           id: 24,
@@ -1442,7 +1442,7 @@
           release_year: 2003,
           decade: '2000s',
           imdb_id: 'tt0364569',
-          tmdb_id: '',
+          tmdb_id: '670',
           genres: ['Thriller', 'Mystery', 'Drama', 'Action'],
           adult_flag: false,
           hypnosis_weight: 'Central Plot',
@@ -1459,7 +1459,7 @@
           trope_markers: ['Post-Hypnotic Trigger Word'],
           watch_links: '',
           streaming_platforms: ['Netflix', 'Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/pWDtjs568ZfOTMbURQBYuT4Qxka.jpg'
         },
         {
           id: 25,
@@ -1468,7 +1468,7 @@
           release_year: 2023,
           decade: '2020s',
           imdb_id: 'tt14966898',
-          tmdb_id: '',
+          tmdb_id: '938614',
           genres: ['Horror', 'Thriller'],
           adult_flag: false,
           hypnosis_weight: 'Major Subplot',
@@ -1485,7 +1485,33 @@
           trope_markers: ['Failed / Backfired Hypnosis'],
           watch_links: '',
           streaming_platforms: ['Shudder', 'Hulu', 'Prime Video', 'Apple TV'],
-          poster_url: ''
+          poster_url: 'https://image.tmdb.org/t/p/w500/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg'
+        },
+        {
+          id: 26,
+          title: 'Suggestive Behavior',
+          alt_titles: '',
+          release_year: 2000,
+          decade: '2000s',
+          imdb_id: '',
+          tmdb_id: '',
+          genres: ['Comedy', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A marriage counselor hypnotizes a couple to help them be more sexually available to each other. But the post-hypnotic command is left on both of them, and they wind up with other people.',
+          hypnotist_character: [],
+          hypnotist_actor: ['George Kaplin'],
+          subject_character: [],
+          subject_actor: ['Melissa Hill', 'Bobby Vitale'],
+          hypnotist_role: ['Marriage Therapist'],
+          realism_score: 3,
+          film_tier: 'Adult/Erotic',
+          induction_method: ['Voice', 'Bell ring'],
+          purpose_effect: ['Therapy'],
+          trope_markers: ['Post-Hypnotic Trigger Word'],
+          watch_links: '',
+          streaming_platforms: ['AdultDVDEmpire'],
+          poster_url: 'https://imgs4cdn.adultempire.com/movie/12739?w=500&h=700&fit=cover'
         }
       ];
 
@@ -1796,7 +1822,8 @@
           'Kanopy': 'bg-teal-500/15 text-teal-300 border-teal-500/35',
           'YouTube': 'bg-red-500/15 text-red-300 border-red-500/35',
           'Apple TV': 'bg-slate-500/20 text-slate-200 border-slate-500/40',
-          'Specialty / Adult VOD': 'bg-pink-500/15 text-pink-300 border-pink-500/35'
+          'Specialty / Adult VOD': 'bg-pink-500/15 text-pink-300 border-pink-500/35',
+          'AdultDVDEmpire': 'bg-pink-500/15 text-pink-300 border-pink-500/35'
         };
         return map[name] || 'bg-obsidian-elevated text-slate-300 border-obsidian-border';
       }
@@ -3280,7 +3307,7 @@
           saveMovies();
           clearAllFilters();
           closeModal(els.csvModal);
-          showToast('Restored the default 25-movie catalog.', 'info');
+          showToast('Restored the built-in 26-movie catalog.', 'info');
         });
 
         // Escape Key closes any open modal
