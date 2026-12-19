@@ -470,12 +470,20 @@
   <!-- ==================== FOOTER ==================== -->
   <footer class="relative z-10 border-t border-obsidian-border/80 bg-obsidian-surface/70 backdrop-blur-md mt-12">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
-      <div class="flex items-center gap-2">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
         <span class="font-bold text-white">HypnoFlicks<span class="text-hypno-violetSoft">.com</span></span>
         <span>&bull;</span>
         <span id="footerCatalogStats">26 entries in local catalog</span>
+        <span>&bull;</span>
+        <a
+          href="mailto:realdeeptrances@gmail.com"
+          class="inline-flex items-center gap-1 text-hypno-violetSoft hover:text-white font-medium transition-colors"
+        >
+          <span>Contact:</span>
+          <span class="underline underline-offset-2">realdeeptrances@gmail.com</span>
+        </a>
       </div>
-      <div>
+      <div class="text-center sm:text-right">
         Catalog data &amp; Watchlist are saved locally in your browser. Use <span class="text-slate-200 font-semibold">Tools / CSV</span> to auto-fetch posters or back up.
       </div>
     </div>
@@ -495,7 +503,10 @@
       <div class="flex items-center justify-between px-6 py-4 bg-obsidian-bg/70 border-b border-obsidian-border">
         <div>
           <h2 id="submitModalTitle" class="text-lg font-bold text-white">Submit a Film to HypnoFlicks</h2>
-          <p id="submitModalSubtitle" class="text-xs text-slate-400 mt-0.5">Add a new hypnosis film to your live catalog (saved locally in your browser).</p>
+          <p id="submitModalSubtitle" class="text-xs text-slate-400 mt-0.5">
+            Add a film to your local catalog — or email suggestions for the public site to
+            <a href="mailto:realdeeptrances@gmail.com?subject=HypnoFlicks%20Film%20Submission" class="text-hypno-violetSoft hover:text-white underline">realdeeptrances@gmail.com</a>.
+          </p>
         </div>
         <button id="closeSubmitModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-obsidian-elevated transition-colors text-xl leading-none" aria-label="Close submit modal">
           &times;
@@ -3177,7 +3188,7 @@
           editingMovieId = null;
           els.submitFilmForm.reset();
           els.submitModalTitle.textContent = 'Submit a Film to HypnoFlicks';
-          els.submitModalSubtitle.textContent = 'Add a new hypnosis film to your live catalog (saved locally in your browser).';
+          els.submitModalSubtitle.innerHTML = 'Add a film to your local catalog — or email suggestions for the public site to <a href="mailto:realdeeptrances@gmail.com?subject=HypnoFlicks%20Film%20Submission" class="text-hypno-violetSoft hover:text-white underline">realdeeptrances@gmail.com</a>.';
           els.submitFilmBtn.textContent = 'Add Film to Catalog';
           els.submitModal.classList.remove('hidden');
           document.body.classList.add('overflow-hidden');
