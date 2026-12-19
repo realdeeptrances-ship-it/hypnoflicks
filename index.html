@@ -1,0 +1,3322 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HypnoFlicks.com — Hypnosis in Film</title>
+  <meta name="description" content="HypnoFlicks.com is the dedicated cinema database cataloging hypnosis in movies — spanning silent classics, mainstream thrillers, 1950s–70s B-movies, grindhouse, and adult films." />
+  <meta property="og:title" content="HypnoFlicks.com — Hypnosis in Film" />
+  <meta property="og:description" content="Explore hypnosis in cinema by induction method, trope, hypnotist, subject, and streaming availability." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b5cf6' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M12 12c0-1.1.9-2 2-2s2 .9 2 2c0 2.2-1.8 4-4 4s-4-1.8-4-4c0-3.3 2.7-6 6-6s6 2.7 6 6c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-5.5 4.5-10 10-10'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          },
+          colors: {
+            obsidian: {
+              bg: '#09090d',
+              surface: '#111118',
+              elevated: '#181824',
+              border: '#262638'
+            },
+            hypno: {
+              violet: '#8b5cf6',
+              violetSoft: '#a78bfa',
+              amber: '#f59e0b',
+              amberSoft: '#fbbf24'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Subtle Dark Hypnotic Spiral Background Styling -->
+  <style>
+    @keyframes hypnoDrift {
+      from { transform: translate(-50%, -50%) rotate(0deg) scale(1.08); }
+      to   { transform: translate(-50%, -50%) rotate(360deg) scale(1.08); }
+    }
+
+    .hypno-bg-canvas {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      background-color: #09090d;
+      /* If you save the generated spiral image as bg-spiral.jpg in your site folder, it layers in automatically */
+      background-image:
+        radial-gradient(ellipse 75% 60% at 50% 38%, rgba(139, 92, 246, 0.10) 0%, rgba(17, 17, 24, 0.45) 55%, rgba(9, 9, 13, 0.96) 100%),
+        radial-gradient(circle at 82% 18%, rgba(245, 158, 11, 0.05) 0%, transparent 45%),
+        url('bg-spiral.jpg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .hypno-bg-spiral {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: max(135vmax, 1350px);
+      height: max(135vmax, 1350px);
+      opacity: 0.11;
+      filter: blur(2px);
+      animation: hypnoDrift 160s linear infinite;
+      will-change: transform;
+    }
+
+    .hypno-bg-vignette {
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 50% 45%, transparent 18%, rgba(9, 9, 13, 0.65) 70%, rgba(9, 9, 13, 0.96) 100%);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .hypno-bg-spiral {
+        animation: none;
+        transform: translate(-50%, -50%) scale(1.08);
+      }
+    }
+  </style>
+</head>
+<body class="bg-obsidian-bg text-slate-200 font-sans antialiased min-h-screen flex flex-col selection:bg-hypno-violet/40 selection:text-white relative">
+
+  <!-- ==================== FIXED SUBTLE HYPNOTIC SPIRAL BACKGROUND ==================== -->
+  <div class="hypno-bg-canvas" aria-hidden="true">
+    <svg class="hypno-bg-spiral" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <radialGradient id="hypnoSpiralGrad" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.45" />
+          <stop offset="45%" stop-color="#8b5cf6" stop-opacity="0.32" />
+          <stop offset="80%" stop-color="#4c1d95" stop-opacity="0.18" />
+          <stop offset="100%" stop-color="#09090d" stop-opacity="0" />
+        </radialGradient>
+      </defs>
+      <g stroke="url(#hypnoSpiralGrad)" stroke-width="18" stroke-linecap="round">
+        <path d="M400 400
+          C 400 385, 422 385, 422 400
+          C 422 425, 378 425, 378 400
+          C 378 360, 448 360, 448 400
+          C 448 455, 348 455, 348 400
+          C 348 328, 480 328, 480 400
+          C 480 488, 314 488, 314 400
+          C 314 292, 518 292, 518 400
+          C 518 528, 274 528, 274 400
+          C 274 250, 560 250, 560 400
+          C 560 572, 230 572, 230 400
+          C 230 205, 608 205, 608 400
+          C 608 620, 182 620, 182 400
+          C 182 155, 658 155, 658 400
+          C 658 672, 130 672, 130 400
+          C 130 100, 712 100, 712 400
+          C 712 728, 74 728, 74 400
+          C 74 42, 768 42, 768 400" />
+      </g>
+    </svg>
+    <div class="hypno-bg-vignette"></div>
+  </div>
+
+  <!-- ==================== STICKY TOP NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-obsidian-bg/85 backdrop-blur-md border-b border-obsidian-border/90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Left: Brand Logo -->
+      <button
+        id="logoResetBtn"
+        type="button"
+        class="flex items-center gap-2.5 shrink-0 text-left group focus:outline-none"
+        title="Reset to full catalog"
+      >
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-hypno-violet to-indigo-700 flex items-center justify-center shadow-lg shadow-hypno-violet/25 group-hover:scale-105 transition-transform">
+          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M12 12c0-1.1.9-2 2-2s2 .9 2 2c0 2.2-1.8 4-4 4s-4-1.8-4-4c0-3.3 2.7-6 6-6s6 2.7 6 6c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-5.5 4.5-10 10-10" />
+          </svg>
+        </div>
+        <div class="hidden sm:block leading-tight">
+          <span class="block text-base font-extrabold tracking-tight text-white">Hypno<span class="text-hypno-violetSoft">Flicks</span><span class="text-[11px] font-semibold text-hypno-amberSoft">.com</span></span>
+          <span class="block text-[10px] font-semibold uppercase tracking-widest text-slate-400">Hypnosis in Film</span>
+        </div>
+      </button>
+
+      <!-- Center: Global Search Input -->
+      <div class="flex-1 max-w-xl relative">
+        <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-slate-400">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.35-4.35" stroke-linecap="round" />
+          </svg>
+        </span>
+        <input
+          id="globalSearch"
+          type="text"
+          autocomplete="off"
+          placeholder="Search movies, actors, characters, or tropes..."
+          class="w-full bg-obsidian-surface/90 border border-obsidian-border rounded-xl pl-10 pr-9 py-2 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-hypno-violet focus:ring-2 focus:ring-hypno-violet/25 transition-all"
+        />
+        <button
+          id="clearSearchBtn"
+          type="button"
+          aria-label="Clear search"
+          class="hidden absolute inset-y-0 right-2.5 flex items-center text-slate-400 hover:text-white px-1"
+        >
+          &times;
+        </button>
+      </div>
+
+      <!-- Right: Action Buttons -->
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <!-- View Switcher Navigation (Desktop) -->
+        <nav class="hidden xl:flex items-center gap-1 mr-1 bg-obsidian-surface/90 border border-obsidian-border rounded-xl p-1" aria-label="Primary Views">
+          <button type="button" data-nav-view="catalog" class="nav-view-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors bg-hypno-violet text-white">
+            Catalog
+          </button>
+          <button type="button" data-nav-view="actors" class="nav-view-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors text-slate-400 hover:text-white">
+            Actors
+          </button>
+          <button type="button" data-nav-view="watchlist" class="nav-view-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors text-slate-400 hover:text-white">
+            <span>Watchlist</span>
+            <span class="watchlist-count-badge hidden px-1.5 py-0.5 rounded-full bg-hypno-amber text-obsidian-bg text-[10px] font-extrabold leading-none">0</span>
+          </button>
+        </nav>
+
+        <!-- + Submit a Film -->
+        <button
+          id="openSubmitModalBtn"
+          type="button"
+          class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-hypno-violet hover:bg-violet-500 text-white text-xs font-semibold transition-colors shadow-sm shadow-hypno-violet/30"
+        >
+          <span class="text-sm leading-none">+</span>
+          <span class="hidden md:inline">Submit Film</span>
+        </button>
+
+        <!-- CSV & Posters Tools -->
+        <button
+          id="openCsvModalBtn"
+          type="button"
+          title="Import/Export CSV & Auto-Fetch Posters"
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-obsidian-surface/90 border border-obsidian-border hover:border-hypno-violet/70 text-slate-200 text-xs font-semibold transition-colors"
+        >
+          <svg class="w-3.5 h-3.5 text-hypno-violetSoft" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="hidden sm:inline">Tools / CSV</span>
+        </button>
+
+        <!-- 18+ Adult Toggle -->
+        <button
+          id="adultToggleBtn"
+          type="button"
+          aria-pressed="false"
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl border text-xs font-semibold transition-all bg-obsidian-surface/90 border-obsidian-border text-slate-400 hover:text-slate-200 hover:border-slate-600"
+        >
+          <span id="adultToggleDot" class="w-2 h-2 rounded-full bg-slate-500"></span>
+          <span id="adultToggleLabel">18+ OFF</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile / Tablet View Switcher Bar -->
+    <div class="xl:hidden border-t border-obsidian-border/70 bg-obsidian-bg/90">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2 flex items-center gap-2 overflow-x-auto">
+        <button type="button" data-nav-view="catalog" class="nav-view-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors bg-hypno-violet text-white shrink-0">
+          Browse Catalog
+        </button>
+        <button type="button" data-nav-view="actors" class="nav-view-btn px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors text-slate-400 hover:text-white shrink-0">
+          Actors &amp; Hypnotists
+        </button>
+        <button type="button" data-nav-view="watchlist" class="nav-view-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors text-slate-400 hover:text-white shrink-0">
+          <span>My Watchlist</span>
+          <span class="watchlist-count-badge hidden px-1.5 py-0.5 rounded-full bg-hypno-amber text-obsidian-bg text-[10px] font-extrabold leading-none">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== QUICK-JUMP PRESET STRIP ==================== -->
+  <section id="presetHeroSection" class="relative z-10 border-b border-obsidian-border/70 bg-obsidian-surface/45 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-3.5">
+        <p class="text-sm text-slate-300">
+          The dedicated index of <span class="text-white font-semibold">hypnosis in cinema</span> — silent classics, mainstream thrillers, 1950s–70s B-movies, grindhouse, and adult titles.
+        </p>
+        <span class="text-xs text-slate-400 shrink-0">Filter by induction method, trope, actor, or streaming platform</span>
+      </div>
+      <div id="presetPills" class="flex flex-wrap items-center gap-2"></div>
+    </div>
+  </section>
+
+  <!-- ==================== MAIN TWO-COLUMN LAYOUT ==================== -->
+  <main class="relative z-10 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 flex-1">
+
+    <!-- ==================== VIEW 1: CATALOG & WATCHLIST ==================== -->
+    <div id="catalogView">
+      <!-- Watchlist Banner (Visible only in Watchlist view) -->
+      <div id="watchlistBanner" class="hidden mb-5 p-4 rounded-2xl bg-obsidian-surface/85 backdrop-blur-md border border-hypno-amber/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div>
+          <h1 class="text-base font-bold text-white flex items-center gap-2">
+            <span class="text-hypno-amber">&#9733;</span>
+            <span>My Hypnosis Watchlist</span>
+          </h1>
+          <p class="text-xs text-slate-400 mt-0.5">Films you have bookmarked to watch later (saved in your browser).</p>
+        </div>
+        <button id="backToCatalogFromWatchlist" type="button" class="px-3.5 py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border text-xs font-semibold text-slate-200 hover:border-hypno-violet transition-colors shrink-0">
+          &larr; Browse Full Catalog
+        </button>
+      </div>
+
+      <!-- Mobile Filter Drawer Trigger -->
+      <div class="lg:hidden mb-4 flex items-center justify-between gap-3">
+        <button
+          id="mobileFilterOpenBtn"
+          type="button"
+          class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian-surface/85 backdrop-blur-md border border-obsidian-border text-sm font-semibold text-white hover:border-hypno-violet transition-colors"
+        >
+          <svg class="w-4 h-4 text-hypno-violetSoft" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path d="M3 4h18l-7 8v6l-4 2v-8L3 4z" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Filters</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col lg:flex-row gap-6 items-start">
+        <!-- Mobile Backdrop -->
+        <div id="mobileFilterBackdrop" class="hidden fixed inset-0 z-40 bg-black/70 backdrop-blur-sm lg:hidden"></div>
+
+        <!-- LEFT SIDEBAR (25% desktop / slide-over drawer on mobile) -->
+        <aside
+          id="filterSidebar"
+          class="fixed inset-y-0 left-0 z-50 w-80 max-w-[85vw] bg-obsidian-surface/90 backdrop-blur-md border-r border-obsidian-border p-5 overflow-y-auto transform -translate-x-full transition-transform duration-200 lg:static lg:translate-x-0 lg:w-72 lg:shrink-0 lg:rounded-2xl lg:border lg:max-h-[calc(100vh-6rem)] lg:sticky lg:top-20"
+        >
+          <div class="flex items-center justify-between pb-3 mb-4 border-b border-obsidian-border">
+            <h2 class="text-sm font-bold uppercase tracking-wider text-white">Filter Catalog</h2>
+            <div class="flex items-center gap-2">
+              <button id="sidebarClearAll" type="button" class="text-xs font-semibold text-hypno-violetSoft hover:text-white transition-colors">
+                Clear All
+              </button>
+              <button id="mobileFilterCloseBtn" type="button" class="lg:hidden p-1 text-slate-400 hover:text-white text-lg leading-none" aria-label="Close filters">
+                &times;
+              </button>
+            </div>
+          </div>
+
+          <!-- Primary Filters -->
+          <div class="space-y-5">
+            <div>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Decade</h3>
+              <div id="filterDecade" class="space-y-1.5 max-h-40 overflow-y-auto pr-1"></div>
+            </div>
+
+            <div>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Film Tier</h3>
+              <div id="filterTier" class="space-y-1.5"></div>
+            </div>
+
+            <div>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Hypnosis Weight</h3>
+              <div id="filterWeight" class="space-y-1.5"></div>
+            </div>
+
+            <div>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Genre</h3>
+              <div id="filterGenre" class="space-y-1.5 max-h-40 overflow-y-auto pr-1"></div>
+            </div>
+
+            <div>
+              <h3 class="text-xs font-bold uppercase tracking-wider text-hypno-amberSoft mb-2">Where to Watch</h3>
+              <div id="filterStreaming" class="space-y-1.5 max-h-40 overflow-y-auto pr-1"></div>
+            </div>
+
+            <!-- Collapsible Advanced Hypnosis Filters -->
+            <div class="pt-3 border-t border-obsidian-border">
+              <button
+                id="toggleAdvancedBtn"
+                type="button"
+                aria-expanded="false"
+                class="w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-hypno-violetSoft hover:text-white transition-colors"
+              >
+                <span>Advanced Hypnosis Filters</span>
+                <span id="advancedChevron" class="transition-transform duration-200">&#9662;</span>
+              </button>
+
+              <div id="advancedFiltersBody" class="hidden mt-4 space-y-5">
+                <div>
+                  <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Induction Method</h3>
+                  <div id="filterInduction" class="space-y-1.5"></div>
+                </div>
+
+                <div>
+                  <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Purpose &amp; Effect</h3>
+                  <div id="filterPurpose" class="space-y-1.5"></div>
+                </div>
+
+                <div>
+                  <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Hypnotist Role</h3>
+                  <div id="filterRole" class="space-y-1.5"></div>
+                </div>
+
+                <div>
+                  <div class="flex items-center justify-between mb-1.5">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400">Min Realism Score</h3>
+                    <span id="realismSliderVal" class="text-xs font-bold text-hypno-amberSoft">Any (1+)</span>
+                  </div>
+                  <input
+                    id="filterRealism"
+                    type="range"
+                    min="1"
+                    max="5"
+                    step="1"
+                    value="1"
+                    class="w-full accent-violet-500 cursor-pointer"
+                  />
+                  <div class="flex justify-between text-[10px] text-slate-500 mt-1">
+                    <span>1 (Magic)</span>
+                    <span>3 (Mixed)</span>
+                    <span>5 (Clinical)</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- MAIN RESULTS AREA (75% desktop) -->
+        <section class="flex-1 min-w-0 w-full">
+          <!-- Top Bar: Result Count + Sort -->
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+            <div class="text-sm text-slate-300">
+              Showing <span id="resultCount" class="font-bold text-white">0</span> of <span id="totalAvailableCount" class="font-semibold text-slate-200">0</span> films
+            </div>
+            <div class="flex items-center gap-2">
+              <label for="sortSelect" class="text-xs font-medium text-slate-400">Sort by:</label>
+              <select
+                id="sortSelect"
+                class="bg-obsidian-surface/90 border border-obsidian-border rounded-xl px-3 py-1.5 text-xs font-semibold text-slate-200 focus:outline-none focus:border-hypno-violet cursor-pointer"
+              >
+                <option value="year-asc">Year (Oldest First)</option>
+                <option value="year-desc">Year (Newest First)</option>
+                <option value="realism-desc">Realism Score (High to Low)</option>
+                <option value="title-asc">Title (A–Z)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Active Filter Chips -->
+          <div id="activeFilterChips" class="hidden flex-wrap items-center gap-2 mb-4"></div>
+
+          <!-- Movie Cards Grid -->
+          <div id="moviesGrid" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-4"></div>
+
+          <!-- Empty State -->
+          <div id="emptyState" class="hidden text-center py-16 px-6 rounded-2xl bg-obsidian-surface/85 backdrop-blur-md border border-obsidian-border">
+            <div class="w-12 h-12 mx-auto mb-3 rounded-2xl bg-obsidian-elevated border border-obsidian-border flex items-center justify-center text-hypno-violetSoft text-xl">
+              &#9678;
+            </div>
+            <h3 class="text-base font-bold text-white mb-1">No films match these exact filters</h3>
+            <p class="text-sm text-slate-400 mb-5 max-w-md mx-auto">Try removing a tag, widening your decade range, or toggling the 18+ catalog if you are looking for adult titles.</p>
+            <button
+              id="emptyResetBtn"
+              type="button"
+              class="px-5 py-2.5 rounded-xl bg-hypno-violet text-white font-semibold text-sm hover:bg-violet-500 transition-colors"
+            >
+              Reset Filters
+            </button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- ==================== VIEW 2: ACTORS & HYPNOTISTS DIRECTORY ==================== -->
+    <section id="actorsView" class="hidden space-y-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-obsidian-border">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-widest text-hypno-violetSoft">Performer Index</span>
+          <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mt-1">Actors, Hypnotists &amp; Subjects</h1>
+          <p class="text-sm text-slate-400 mt-1">Click any performer to view every hypnosis film in their catalog.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <input
+            id="actorSearchInput"
+            type="text"
+            placeholder="Filter performers..."
+            class="bg-obsidian-surface/90 border border-obsidian-border rounded-xl px-3.5 py-2 text-xs text-white placeholder-slate-400 focus:outline-none focus:border-hypno-violet w-48 sm:w-56"
+          />
+          <select id="actorRoleFilter" class="bg-obsidian-surface/90 border border-obsidian-border rounded-xl px-3 py-2 text-xs font-medium text-slate-200 focus:outline-none focus:border-hypno-violet cursor-pointer">
+            <option value="all">All Roles</option>
+            <option value="hypnotist">Hypnotists Only</option>
+            <option value="subject">Subjects Only</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="actorsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="relative z-10 border-t border-obsidian-border/80 bg-obsidian-surface/70 backdrop-blur-md mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-white">HypnoFlicks<span class="text-hypno-violetSoft">.com</span></span>
+        <span>&bull;</span>
+        <span id="footerCatalogStats">25 entries in local catalog</span>
+      </div>
+      <div>
+        Catalog data &amp; Watchlist are saved locally in your browser. Use <span class="text-slate-200 font-semibold">Tools / CSV</span> to auto-fetch posters or back up.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MOVIE DETAIL MODAL ==================== -->
+  <div id="detailModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm overflow-y-auto p-4 sm:p-6 flex items-start justify-center">
+    <div class="relative w-full max-w-4xl bg-obsidian-surface border border-obsidian-border rounded-2xl shadow-2xl overflow-hidden my-auto">
+      <div id="detailModalContent"></div>
+    </div>
+  </div>
+
+  <!-- ==================== SUBMIT / EDIT FILM MODAL ==================== -->
+  <div id="submitModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm overflow-y-auto p-4 sm:p-6 flex items-start justify-center">
+    <div class="relative w-full max-w-3xl bg-obsidian-surface border border-obsidian-border rounded-2xl shadow-2xl overflow-hidden my-auto">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-4 bg-obsidian-bg/70 border-b border-obsidian-border">
+        <div>
+          <h2 id="submitModalTitle" class="text-lg font-bold text-white">Submit a Film to HypnoFlicks</h2>
+          <p id="submitModalSubtitle" class="text-xs text-slate-400 mt-0.5">Add a new hypnosis film to your live catalog (saved locally in your browser).</p>
+        </div>
+        <button id="closeSubmitModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-obsidian-elevated transition-colors text-xl leading-none" aria-label="Close submit modal">
+          &times;
+        </button>
+      </div>
+
+      <!-- Form Body -->
+      <form id="submitFilmForm" class="p-6 space-y-5 max-h-[78vh] overflow-y-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div class="sm:col-span-2">
+            <label for="fTitle" class="block text-xs font-semibold text-slate-300 mb-1">Movie Title *</label>
+            <input id="fTitle" type="text" required placeholder="e.g., The Hypnotic Eye" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+          <div>
+            <label for="fYear" class="block text-xs font-semibold text-slate-300 mb-1">Release Year *</label>
+            <input id="fYear" type="number" required min="1890" max="2035" placeholder="1960" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+        </div>
+
+        <!-- Poster URL -->
+        <div>
+          <label for="fPosterUrl" class="block text-xs font-semibold text-hypno-violetSoft mb-1">Poster Image URL (optional)</label>
+          <input id="fPosterUrl" type="text" placeholder="https://image.tmdb.org/t/p/w500/... or posters/my-movie.jpg" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          <p class="text-[11px] text-slate-500 mt-1">Paste any direct image link (.jpg / .png / .webp) or a local path. Leave blank to use the hypnotic spiral artwork.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label for="fAltTitles" class="block text-xs font-semibold text-slate-300 mb-1">Alt / Foreign Titles</label>
+            <input id="fAltTitles" type="text" placeholder="e.g., Ipnosi" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+          <div>
+            <label for="fImdbId" class="block text-xs font-semibold text-slate-300 mb-1">IMDb ID</label>
+            <input id="fImdbId" type="text" placeholder="tt0053931" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+          <div>
+            <label for="fTmdbId" class="block text-xs font-semibold text-slate-300 mb-1">TMDB ID</label>
+            <input id="fTmdbId" type="text" placeholder="Optional" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label for="fTier" class="block text-xs font-semibold text-slate-300 mb-1">Film Tier</label>
+            <select id="fTier" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet">
+              <option value="Mainstream Classic">Mainstream Classic</option>
+              <option value="Cult/Indie">Cult/Indie</option>
+              <option value="So-Bad-It's-Good / Camp">So-Bad-It's-Good / Camp</option>
+              <option value="Grindhouse/Exploitation">Grindhouse/Exploitation</option>
+              <option value="Adult/Erotic">Adult/Erotic</option>
+            </select>
+          </div>
+          <div>
+            <label for="fWeight" class="block text-xs font-semibold text-slate-300 mb-1">Hypnosis Weight</label>
+            <select id="fWeight" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet">
+              <option value="Central Plot">Central Plot</option>
+              <option value="Major Subplot">Major Subplot</option>
+              <option value="Single Scene / Cameo">Single Scene / Cameo</option>
+            </select>
+          </div>
+          <div>
+            <label for="fRealism" class="block text-xs font-semibold text-slate-300 mb-1">Realism Score (1–5)</label>
+            <select id="fRealism" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet">
+              <option value="1">1 — Pure Hollywood Magic</option>
+              <option value="2">2 — Stylized Thriller</option>
+              <option value="3">3 — Semi-Grounded</option>
+              <option value="4">4 — Plausible Psychological</option>
+              <option value="5">5 — Clinical / Stage Realism</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
+          <div>
+            <label for="fGenres" class="block text-xs font-semibold text-slate-300 mb-1">Genres (separate with `;`)</label>
+            <input id="fGenres" type="text" placeholder="Horror; Sci-Fi; Mystery" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+          <label class="flex items-center gap-2.5 mt-4 sm:mt-5 cursor-pointer select-none">
+            <input id="fAdultFlag" type="checkbox" class="w-4 h-4 rounded accent-rose-500" />
+            <span class="text-xs font-semibold text-rose-300">Mark as 18+ Adult / Erotic Title</span>
+          </label>
+        </div>
+
+        <div>
+          <label for="fSummary" class="block text-xs font-semibold text-slate-300 mb-1">Hypnosis Summary (2–3 sentences)</label>
+          <textarea id="fSummary" rows="2" placeholder="Describe how hypnosis is used in the plot..." class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3.5 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet"></textarea>
+        </div>
+
+        <!-- Hypnotist & Subject -->
+        <div class="p-4 rounded-xl bg-obsidian-bg/60 border border-obsidian-border space-y-3">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-hypno-violetSoft">Hypnotist vs. Subject (separate multiple with `;`)</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label for="fHypChar" class="block text-xs font-medium text-slate-400 mb-1">Hypnotist Character</label>
+              <input id="fHypChar" type="text" placeholder="Dr. Caligari" class="w-full bg-obsidian-surface border border-obsidian-border rounded-xl px-3 py-1.5 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+            </div>
+            <div>
+              <label for="fHypActor" class="block text-xs font-medium text-slate-400 mb-1">Hypnotist Actor</label>
+              <input id="fHypActor" type="text" placeholder="Werner Krauss" class="w-full bg-obsidian-surface border border-obsidian-border rounded-xl px-3 py-1.5 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+            </div>
+            <div>
+              <label for="fHypRole" class="block text-xs font-medium text-slate-400 mb-1">Hypnotist Role</label>
+              <input id="fHypRole" type="text" placeholder="Stage Magician; Mad Scientist" class="w-full bg-obsidian-surface border border-obsidian-border rounded-xl px-3 py-1.5 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+            </div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="fSubChar" class="block text-xs font-medium text-slate-400 mb-1">Subject Character(s)</label>
+              <input id="fSubChar" type="text" placeholder="Cesare" class="w-full bg-obsidian-surface border border-obsidian-border rounded-xl px-3 py-1.5 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+            </div>
+            <div>
+              <label for="fSubActor" class="block text-xs font-medium text-slate-400 mb-1">Subject Actor(s)</label>
+              <input id="fSubActor" type="text" placeholder="Conrad Veidt" class="w-full bg-obsidian-surface border border-obsidian-border rounded-xl px-3 py-1.5 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Tropes & Techniques -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label for="fInduction" class="block text-xs font-semibold text-slate-300 mb-1">Induction Method (`;`)</label>
+            <input id="fInduction" type="text" placeholder="Voice / Eye Contact" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+          <div>
+            <label for="fPurpose" class="block text-xs font-semibold text-slate-300 mb-1">Purpose &amp; Effect (`;`)</label>
+            <input id="fPurpose" type="text" placeholder="Mind Control / Assassin" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+          <div>
+            <label for="fTropes" class="block text-xs font-semibold text-slate-300 mb-1">Trope Markers (`;`)</label>
+            <input id="fTropes" type="text" placeholder="Post-Hypnotic Trigger Word" class="w-full bg-obsidian-bg border border-obsidian-border rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+          </div>
+        </div>
+
+        <!-- Streaming & Watch Links -->
+        <div class="p-4 rounded-xl bg-obsidian-bg/60 border border-obsidian-border space-y-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="fStreaming" class="block text-xs font-semibold text-hypno-amberSoft mb-1">Streaming Platforms (`;`)</label>
+              <input id="fStreaming" type="text" placeholder="Tubi; Prime Video; Shudder" class="w-full bg-obsidian-surface border border-obsidian-border rounded-xl px-3 py-1.5 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+            </div>
+            <div>
+              <label for="fWatchLink" class="block text-xs font-semibold text-slate-300 mb-1">Direct Watch URL (optional)</label>
+              <input id="fWatchLink" type="url" placeholder="https://archive.org/..." class="w-full bg-obsidian-surface border border-obsidian-border rounded-xl px-3 py-1.5 text-sm text-white focus:outline-none focus:border-hypno-violet" />
+            </div>
+          </div>
+          <div>
+            <span class="block text-[11px] text-slate-400 mb-1.5">Quick-add streaming platforms:</span>
+            <div id="streamingQuickChips" class="flex flex-wrap gap-1.5">
+              <button type="button" data-quick-platform="Tubi" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Tubi</button>
+              <button type="button" data-quick-platform="Internet Archive" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Internet Archive</button>
+              <button type="button" data-quick-platform="Prime Video" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Prime Video</button>
+              <button type="button" data-quick-platform="Shudder" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Shudder</button>
+              <button type="button" data-quick-platform="Peacock" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Peacock</button>
+              <button type="button" data-quick-platform="Hulu" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Hulu</button>
+              <button type="button" data-quick-platform="Netflix" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Netflix</button>
+              <button type="button" data-quick-platform="Plex" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Plex</button>
+              <button type="button" data-quick-platform="Kanopy" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Kanopy</button>
+              <button type="button" data-quick-platform="YouTube" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ YouTube</button>
+              <button type="button" data-quick-platform="Apple TV" class="px-2 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-[11px] text-slate-300 hover:border-hypno-amber hover:text-white transition-colors">+ Apple TV</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Footer -->
+        <div class="flex items-center justify-end gap-3 pt-4 border-t border-obsidian-border">
+          <button id="cancelSubmitBtn" type="button" class="px-4 py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border text-sm font-medium text-slate-300 hover:text-white transition-colors">
+            Cancel
+          </button>
+          <button id="submitFilmBtn" type="submit" class="px-5 py-2 rounded-xl bg-hypno-violet text-white text-sm font-semibold hover:bg-violet-500 transition-colors shadow-sm">
+            Add Film to Catalog
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== TOOLS / CSV & POSTER FETCH MODAL ==================== -->
+  <div id="csvModal" class="hidden fixed inset-0 z-50 bg-black/80 backdrop-blur-sm overflow-y-auto p-4 sm:p-6 flex items-start justify-center">
+    <div class="relative w-full max-w-xl bg-obsidian-surface border border-obsidian-border rounded-2xl shadow-2xl overflow-hidden my-auto">
+      <div class="flex items-center justify-between px-6 py-4 bg-obsidian-bg/70 border-b border-obsidian-border">
+        <div>
+          <h2 class="text-lg font-bold text-white">Catalog Tools, Posters &amp; CSV</h2>
+          <p class="text-xs text-slate-400 mt-0.5">Auto-fetch movie posters or export/import your 23-column CSV catalog.</p>
+        </div>
+        <button id="closeCsvModalBtn" type="button" class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-obsidian-elevated transition-colors text-xl leading-none" aria-label="Close tools modal">
+          &times;
+        </button>
+      </div>
+
+      <div class="p-6 space-y-6 max-h-[80vh] overflow-y-auto">
+        <!-- Auto-Fetch Movie Posters (TMDB) -->
+        <div class="p-4 rounded-xl bg-gradient-to-br from-hypno-violet/10 to-obsidian-bg border border-hypno-violet/40 space-y-3">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <h3 class="text-sm font-bold text-white">Auto-Fetch Movie Posters (Free TMDB API)</h3>
+              <p class="text-xs text-slate-400 mt-0.5">
+                Automatically fills in posters using each movie's IMDb ID or title. Get a free API key at
+                <a href="https://www.themoviedb.org/settings/api" target="_blank" rel="noopener noreferrer" class="text-hypno-violetSoft underline hover:text-white">themoviedb.org</a>.
+              </p>
+            </div>
+          </div>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input
+              id="tmdbApiKeyInput"
+              type="password"
+              placeholder="Paste your TMDB API Key (v3)..."
+              class="flex-1 bg-obsidian-surface border border-obsidian-border rounded-xl px-3.5 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-hypno-violet"
+            />
+            <button
+              id="fetchPostersBtn"
+              type="button"
+              class="px-4 py-2 rounded-xl bg-hypno-amber hover:bg-amber-400 text-obsidian-bg text-xs font-bold transition-colors shrink-0"
+            >
+              Fetch Missing Posters
+            </button>
+          </div>
+          <p id="fetchPostersStatus" class="hidden text-xs text-hypno-violetSoft font-medium"></p>
+        </div>
+
+        <!-- Export Section -->
+        <div class="p-4 rounded-xl bg-obsidian-bg/70 border border-obsidian-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div>
+            <h3 class="text-sm font-bold text-white">Export Current Catalog</h3>
+            <p class="text-xs text-slate-400 mt-0.5">Download all <span id="csvExportCount" class="text-white font-semibold">25</span> movies (including poster URLs) as <code class="text-hypno-violetSoft">hypnoflicks_movies.csv</code>.</p>
+          </div>
+          <button id="exportCsvBtn" type="button" class="px-4 py-2 rounded-xl bg-hypno-violet hover:bg-violet-500 text-white text-xs font-semibold transition-colors shrink-0">
+            Download CSV
+          </button>
+        </div>
+
+        <!-- Import Section -->
+        <div class="space-y-3">
+          <div class="flex items-center justify-between">
+            <h3 class="text-sm font-bold text-white">Import CSV File</h3>
+            <div class="flex items-center gap-3 text-xs">
+              <label class="inline-flex items-center gap-1.5 cursor-pointer text-slate-300">
+                <input type="radio" name="csvImportMode" value="merge" checked class="accent-violet-500" />
+                <span>Merge</span>
+              </label>
+              <label class="inline-flex items-center gap-1.5 cursor-pointer text-slate-300">
+                <input type="radio" name="csvImportMode" value="replace" class="accent-violet-500" />
+                <span>Replace All</span>
+              </label>
+            </div>
+          </div>
+
+          <div
+            id="csvDropZone"
+            class="border-2 border-dashed border-obsidian-border hover:border-hypno-violet/70 rounded-xl p-6 text-center transition-colors cursor-pointer bg-obsidian-bg/40"
+          >
+            <input id="csvFileInput" type="file" accept=".csv,text/csv" class="hidden" />
+            <p class="text-sm font-semibold text-white mb-1">Drop a `.csv` file here or click to browse</p>
+            <p class="text-xs text-slate-400">Compatible with 21, 22, and 23-column HypnoFlicks CSV templates.</p>
+          </div>
+        </div>
+
+        <!-- Reset Default Data Section -->
+        <div class="pt-4 border-t border-obsidian-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="text-xs text-slate-400">
+            Want a fresh start? Restore the original 25-movie catalog.
+          </div>
+          <button
+            id="resetDefaultDataBtn"
+            type="button"
+            class="px-3.5 py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border hover:border-rose-500/60 text-xs font-semibold text-rose-300 transition-colors shrink-0"
+          >
+            Reset Default Data
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 18+ AGE CONFIRMATION MODAL ==================== -->
+  <div id="ageModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-sm p-4 flex items-center justify-center">
+    <div class="w-full max-w-md bg-obsidian-surface border border-rose-500/40 rounded-2xl p-6 shadow-2xl space-y-4">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-rose-500/15 border border-rose-500/40 flex items-center justify-center text-rose-400 font-extrabold text-sm">
+          18+
+        </div>
+        <div>
+          <h2 class="text-base font-bold text-white">Enable Adult &amp; Exploitation Titles?</h2>
+          <p class="text-xs text-slate-400">Age verification required</p>
+        </div>
+      </div>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        Turning on the <span class="font-semibold text-white">18+ filter</span> includes adult, erotic, and grindhouse hypnosis filmography entries. Posters for adult titles remain softly blurred until hovered or opened.
+      </p>
+      <div class="flex items-center justify-end gap-2.5 pt-2">
+        <button id="ageCancelBtn" type="button" class="px-4 py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border text-xs font-semibold text-slate-300 hover:text-white transition-colors">
+          Keep SafeSearch ON
+        </button>
+        <button id="ageConfirmBtn" type="button" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-500 text-xs font-semibold text-white transition-colors">
+          I am 18+ — Show All
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION CONTAINER ==================== -->
+  <div id="toastContainer" class="fixed bottom-5 right-5 z-[60] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ==================== APPLICATION SCRIPT ==================== -->
+  <script>
+    (() => {
+      'use strict';
+
+      const STORAGE_KEY = 'trancedb_movies_v4';
+      const WATCHLIST_KEY = 'trancedb_watchlist_v1';
+      const TMDB_KEY_STORAGE = 'hypnoflicks_tmdb_key';
+
+      /* =====================================================================
+         1. SCHEMA HEADERS (EXACT 23 COLUMNS) & DEFAULT 25-MOVIE DATASET
+         ===================================================================== */
+      const CSV_HEADERS = [
+        'title',
+        'alt_titles',
+        'release_year',
+        'decade',
+        'imdb_id',
+        'tmdb_id',
+        'genres',
+        'adult_flag',
+        'hypnosis_weight',
+        'hypnosis_summary',
+        'hypnotist_character',
+        'hypnotist_actor',
+        'subject_character',
+        'subject_actor',
+        'hypnotist_role',
+        'realism_score',
+        'film_tier',
+        'induction_method',
+        'purpose_effect',
+        'trope_markers',
+        'watch_links',
+        'streaming_platforms',
+        'poster_url'
+      ];
+
+      const DEFAULT_MOVIES = [
+        {
+          id: 1,
+          title: 'The Case of Becky',
+          alt_titles: '',
+          release_year: 1915,
+          decade: '1910s',
+          imdb_id: 'tt0005060',
+          tmdb_id: '',
+          genres: ['Drama', 'Silent'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: "A stage hypnotist's lingering mental influence splits a young woman's mind into two personalities until a rival doctor uses hypnosis to break his hold.",
+          hypnotist_character: ['Balzamo', 'Dr. John Arnold'],
+          hypnotist_actor: ['Theodore Roberts', 'Carlyle Blackwell'],
+          subject_character: ['Dorothy / Becky'],
+          subject_actor: ['Blanche Sweet'],
+          hypnotist_role: ['Stage Magician', 'Psychiatrist/Doctor'],
+          realism_score: 1,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin', 'Therapeutic / Trauma'],
+          trope_markers: ['Hypnotist Gets Hypnotized'],
+          watch_links: 'https://archive.org',
+          streaming_platforms: ['Internet Archive', 'YouTube'],
+          poster_url: ''
+        },
+        {
+          id: 2,
+          title: 'The Cabinet of Dr. Caligari',
+          alt_titles: 'Das Cabinet des Dr. Caligari',
+          release_year: 1920,
+          decade: '1920s',
+          imdb_id: 'tt0010323',
+          tmdb_id: '',
+          genres: ['Horror', 'Mystery', 'Silent'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A deranged fairground hypnotist keeps a somnambulist in a trance-like sleep and commands him to commit murders at night.',
+          hypnotist_character: ['Dr. Caligari'],
+          hypnotist_actor: ['Werner Krauss'],
+          subject_character: ['Cesare'],
+          subject_actor: ['Conrad Veidt'],
+          hypnotist_role: ['Stage Magician', 'Mad Scientist'],
+          realism_score: 1,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: 'https://archive.org',
+          streaming_platforms: ['Internet Archive', 'Tubi', 'Kanopy', 'Plex'],
+          poster_url: ''
+        },
+        {
+          id: 3,
+          title: 'Dr. Mabuse, the Gambler',
+          alt_titles: 'Dr. Mabuse, der Spieler',
+          release_year: 1922,
+          decade: '1920s',
+          imdb_id: 'tt0013086',
+          tmdb_id: '',
+          genres: ['Crime', 'Mystery', 'Thriller', 'Silent'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A criminal mastermind and psychoanalyst uses telepathic hypnosis to manipulate gamblers, stockbrokers, and investigators across Weimar Berlin.',
+          hypnotist_character: ['Dr. Mabuse'],
+          hypnotist_actor: ['Rudolf Klein-Rogge'],
+          subject_character: ['Edgar Hull', 'Countess Dusy Told', 'Prosecutor Norbert von Wenk'],
+          subject_actor: ['Paul Richter', 'Gertrude Welcker', 'Bernhard Goetzke'],
+          hypnotist_role: ['Mad Scientist', 'Psychiatrist/Doctor'],
+          realism_score: 1,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin', 'Mass Hypnosis'],
+          trope_markers: ['Blank Stare / Zombie Walk', 'Swirling Eyes VFX'],
+          watch_links: 'https://archive.org',
+          streaming_platforms: ['Internet Archive', 'Kanopy', 'Tubi'],
+          poster_url: ''
+        },
+        {
+          id: 4,
+          title: 'Dracula',
+          alt_titles: '',
+          release_year: 1931,
+          decade: '1930s',
+          imdb_id: 'tt0021814',
+          tmdb_id: '',
+          genres: ['Horror', 'Fantasy'],
+          adult_flag: false,
+          hypnosis_weight: 'Major Subplot',
+          hypnosis_summary: 'Count Dracula uses his hypnotic gaze to enslave Renfield and lure Mina Seward under his vampiric control.',
+          hypnotist_character: ['Count Dracula'],
+          hypnotist_actor: ['Bela Lugosi'],
+          subject_character: ['Renfield', 'Mina Seward'],
+          subject_actor: ['Dwight Frye', 'Helen Chandler'],
+          hypnotist_role: ['Alien/Supernatural'],
+          realism_score: 1,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin', 'Erotic / Seduction'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Peacock', 'Prime Video', 'Apple TV'],
+          poster_url: ''
+        },
+        {
+          id: 5,
+          title: 'The She-Creature',
+          alt_titles: '',
+          release_year: 1956,
+          decade: '1950s',
+          imdb_id: 'tt0049751',
+          tmdb_id: '',
+          genres: ['Horror', 'Sci-Fi'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'An unscrupulous carnival hypnotist regresses his female assistant to a past life, causing her to physically manifest as a prehistoric sea monster he uses for murder.',
+          hypnotist_character: ['Dr. Carlo Lombardi'],
+          hypnotist_actor: ['Chester Morris'],
+          subject_character: ['Andrea Talbott'],
+          subject_actor: ['Marla English'],
+          hypnotist_role: ['Stage Magician'],
+          realism_score: 1,
+          film_tier: "So-Bad-It's-Good / Camp",
+          induction_method: ['Voice / Eye Contact', 'Spinning Spiral / Wheel'],
+          purpose_effect: ['Past-Life Regression', 'Monster Transformation'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Hypnotist Gets Hypnotized'],
+          watch_links: 'https://tubitv.com',
+          streaming_platforms: ['Tubi', 'Plex', 'Prime Video'],
+          poster_url: ''
+        },
+        {
+          id: 6,
+          title: 'I Was a Teenage Werewolf',
+          alt_titles: '',
+          release_year: 1957,
+          decade: '1950s',
+          imdb_id: 'tt0050530',
+          tmdb_id: '',
+          genres: ['Horror', 'Sci-Fi'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A mad psychologist injects a troubled teenager with a scopolamine serum and uses hypnotic regression to unlock his primitive instincts, turning him into a werewolf whenever a bell rings.',
+          hypnotist_character: ['Dr. Alfred Brandon'],
+          hypnotist_actor: ['Whit Bissell'],
+          subject_character: ['Tony Rivers'],
+          subject_actor: ['Michael Landon'],
+          hypnotist_role: ['Psychiatrist/Doctor', 'Mad Scientist'],
+          realism_score: 1,
+          film_tier: "So-Bad-It's-Good / Camp",
+          induction_method: ['Drugs + Suggestion', 'Voice / Eye Contact'],
+          purpose_effect: ['Past-Life Regression', 'Monster Transformation'],
+          trope_markers: ['Post-Hypnotic Trigger Word'],
+          watch_links: '',
+          streaming_platforms: ['YouTube', 'Internet Archive'],
+          poster_url: ''
+        },
+        {
+          id: 7,
+          title: 'The Hypnotic Eye',
+          alt_titles: '',
+          release_year: 1960,
+          decade: '1960s',
+          imdb_id: 'tt0053931',
+          tmdb_id: '',
+          genres: ['Horror', 'Mystery'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A stage hypnotist and his scarred assistant plant post-hypnotic suggestions in beautiful women, compelling them to mutilate themselves later.',
+          hypnotist_character: ['Desmond', 'Justine'],
+          hypnotist_actor: ['Jacques Bergerac', 'Allison Hayes'],
+          subject_character: ['Marcia Blaine', 'Dodie Wilson'],
+          subject_actor: ['Marcia Henderson', 'Merry Anders'],
+          hypnotist_role: ['Stage Magician'],
+          realism_score: 1,
+          film_tier: "So-Bad-It's-Good / Camp",
+          induction_method: ['Voice / Eye Contact', 'Spinning Spiral / Wheel'],
+          purpose_effect: ['Mind Control / Assassin'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Tubi', 'Prime Video', 'Apple TV'],
+          poster_url: ''
+        },
+        {
+          id: 8,
+          title: 'The Manchurian Candidate',
+          alt_titles: '',
+          release_year: 1962,
+          decade: '1960s',
+          imdb_id: 'tt0056218',
+          tmdb_id: '',
+          genres: ['Thriller', 'Drama', 'War'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'Captured American soldiers are brainwashed and conditioned with a post-hypnotic trigger so one of them will unknowingly carry out a political assassination.',
+          hypnotist_character: ['Dr. Yen Lo'],
+          hypnotist_actor: ['Khigh Dhiegh'],
+          subject_character: ['Raymond Shaw', 'Major Bennett Marco'],
+          subject_actor: ['Laurence Harvey', 'Frank Sinatra'],
+          hypnotist_role: ['Mad Scientist', 'Cult Leader'],
+          realism_score: 2,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Drugs + Suggestion', 'Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin', 'Memory Erasure / Implantation'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Tubi', 'Prime Video', 'Apple TV', 'Kanopy'],
+          poster_url: ''
+        },
+        {
+          id: 9,
+          title: 'The Sorcerers',
+          alt_titles: '',
+          release_year: 1967,
+          decade: '1960s',
+          imdb_id: 'tt0062291',
+          tmdb_id: '',
+          genres: ['Horror', 'Sci-Fi'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: "An elderly medical hypnotist invents a flashing-light machine that lets him and his wife control a young man's mind and vicariously feel his sensations—until his wife forces him to commit murder.",
+          hypnotist_character: ['Prof. Marcus Monserrat', 'Estelle Monserrat'],
+          hypnotist_actor: ['Boris Karloff', 'Catherine Lacey'],
+          subject_character: ['Mike Roscoe'],
+          subject_actor: ['Ian Ogilvy'],
+          hypnotist_role: ['Psychiatrist/Doctor', 'Mad Scientist'],
+          realism_score: 1,
+          film_tier: 'Cult/Indie',
+          induction_method: ['Sci-Fi Machine / Flashing Lights'],
+          purpose_effect: ['Mind Control / Assassin'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Shudder', 'Tubi', 'Prime Video'],
+          poster_url: ''
+        },
+        {
+          id: 10,
+          title: 'The Wizard of Gore',
+          alt_titles: '',
+          release_year: 1970,
+          decade: '1970s',
+          imdb_id: 'tt0066578',
+          tmdb_id: '',
+          genres: ['Horror'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A sinister stage magician uses mass hypnosis to make his audience and volunteers believe his gruesome onstage mutilations are harmless illusions, until the victims die of their wounds hours later.',
+          hypnotist_character: ['Montag the Magnificent'],
+          hypnotist_actor: ['Ray Sager'],
+          subject_character: ['Sherry Carson'],
+          subject_actor: ['Judy Cler'],
+          hypnotist_role: ['Stage Magician'],
+          realism_score: 1,
+          film_tier: 'Grindhouse/Exploitation',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Mass Hypnosis', 'Mind Control / Assassin'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Tubi', 'Shudder', 'Plex'],
+          poster_url: ''
+        },
+        {
+          id: 11,
+          title: 'Hypnotic Sensations',
+          alt_titles: '',
+          release_year: 1986,
+          decade: '1980s',
+          imdb_id: '',
+          tmdb_id: '',
+          genres: ['Adult', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A hypnotist uses trance induction and suggestive conditioning to draw subjects into erotic fantasies.',
+          hypnotist_character: ['Uncredited'],
+          hypnotist_actor: ['R. Bolla', 'Rick Cassidy'],
+          subject_character: ['Uncredited'],
+          subject_actor: ['Ginger Lynn', 'Christy Canyon', 'Jessica Wylde'],
+          hypnotist_role: ['Stage Magician', 'Psychiatrist/Doctor'],
+          realism_score: 1,
+          film_tier: 'Adult/Erotic',
+          induction_method: ['Swinging Watch / Pendulum', 'Voice / Eye Contact'],
+          purpose_effect: ['Erotic / Seduction'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Specialty / Adult VOD'],
+          poster_url: ''
+        },
+        {
+          id: 12,
+          title: 'Office Space',
+          alt_titles: '',
+          release_year: 1999,
+          decade: '1990s',
+          imdb_id: 'tt0151804',
+          tmdb_id: '',
+          genres: ['Comedy'],
+          adult_flag: false,
+          hypnosis_weight: 'Major Subplot',
+          hypnosis_summary: 'An occupational hypnotherapist puts a stressed programmer into a deeply relaxed trance—and then dies of a heart attack before snapping him out of it.',
+          hypnotist_character: ['Dr. Swanson'],
+          hypnotist_actor: ['Michael McShane'],
+          subject_character: ['Peter Gibbons'],
+          subject_actor: ['Ron Livingston'],
+          hypnotist_role: ['Psychiatrist/Doctor'],
+          realism_score: 2,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Therapeutic / Trauma', 'Stage Comedy / Embarrassment'],
+          trope_markers: ['Failed / Backfired Hypnosis'],
+          watch_links: '',
+          streaming_platforms: ['Hulu', 'Prime Video', 'Apple TV'],
+          poster_url: ''
+        },
+        {
+          id: 13,
+          title: 'Stir of Echoes',
+          alt_titles: '',
+          release_year: 1999,
+          decade: '1990s',
+          imdb_id: 'tt0164181',
+          tmdb_id: '',
+          genres: ['Horror', 'Mystery', 'Thriller'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: "After being hypnotized at a house party with the suggestion to 'be more open-minded,' a skeptical blue-collar worker begins experiencing terrifying psychic visions of a local murder.",
+          hypnotist_character: ['Lisa'],
+          hypnotist_actor: ['Illeana Douglas'],
+          subject_character: ['Tom Witzky'],
+          subject_actor: ['Kevin Bacon'],
+          hypnotist_role: ['Accidental Amateur'],
+          realism_score: 3,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Therapeutic / Trauma'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Failed / Backfired Hypnosis'],
+          watch_links: '',
+          streaming_platforms: ['Tubi', 'Plex', 'Prime Video'],
+          poster_url: ''
+        },
+        {
+          id: 14,
+          title: 'Trance',
+          alt_titles: '',
+          release_year: 2013,
+          decade: '2010s',
+          imdb_id: 'tt1924429',
+          tmdb_id: '',
+          genres: ['Crime', 'Drama', 'Mystery', 'Thriller'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A gang of art thieves hires a hypnotherapist to recover the location of a stolen painting from an amnesiac auctioneer, unraveling a tangled web of implanted memories and double-crosses.',
+          hypnotist_character: ['Elizabeth Lamb'],
+          hypnotist_actor: ['Rosario Dawson'],
+          subject_character: ['Simon Newton'],
+          subject_actor: ['James McAvoy'],
+          hypnotist_role: ['Psychiatrist/Doctor'],
+          realism_score: 3,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Memory Erasure / Implantation', 'Mind Control / Assassin'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Failed / Backfired Hypnosis'],
+          watch_links: '',
+          streaming_platforms: ['Hulu', 'Prime Video', 'Apple TV'],
+          poster_url: ''
+        },
+        {
+          id: 15,
+          title: 'Get Out',
+          alt_titles: '',
+          release_year: 2017,
+          decade: '2010s',
+          imdb_id: 'tt5052448',
+          tmdb_id: '',
+          genres: ['Horror', 'Thriller', 'Mystery'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A psychiatrist uses a silver spoon clinking against a teacup to trap unsuspecting victims in a paralyzed mental void called the Sunken Place.',
+          hypnotist_character: ['Missy Armitage'],
+          hypnotist_actor: ['Catherine Keener'],
+          subject_character: ['Chris Washington'],
+          subject_actor: ['Daniel Kaluuya'],
+          hypnotist_role: ['Psychiatrist/Doctor'],
+          realism_score: 2,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Teacup / Everyday Object', 'Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin', 'Therapeutic / Trauma'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Peacock', 'Prime Video', 'Apple TV'],
+          poster_url: ''
+        },
+        {
+          id: 16,
+          title: 'Svengali',
+          alt_titles: '',
+          release_year: 1931,
+          decade: '1930s',
+          imdb_id: 'tt0022454',
+          tmdb_id: '',
+          genres: ['Drama', 'Horror', 'Romance'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: "A sinister Parisian singing master uses telepathic hypnosis to turn a tone-deaf artist's model into a famous opera diva who can only sing while under his trance.",
+          hypnotist_character: ['Svengali'],
+          hypnotist_actor: ['John Barrymore'],
+          subject_character: ["Trilby O'Ferrall"],
+          subject_actor: ['Marian Marsh'],
+          hypnotist_role: ['Stage Magician'],
+          realism_score: 1,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin', 'Erotic / Seduction'],
+          trope_markers: ['Blank Stare / Zombie Walk', 'Swirling Eyes VFX'],
+          watch_links: 'https://archive.org',
+          streaming_platforms: ['Internet Archive', 'Tubi', 'Plex'],
+          poster_url: ''
+        },
+        {
+          id: 17,
+          title: 'Voodoo Man',
+          alt_titles: '',
+          release_year: 1944,
+          decade: '1940s',
+          imdb_id: 'tt0037441',
+          tmdb_id: '',
+          genres: ['Horror', 'Sci-Fi'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A mad doctor uses a mix of hypnosis and voodoo rituals to abduct young women and attempt to transfer their life force into his comatose wife.',
+          hypnotist_character: ['Dr. Richard Marlowe'],
+          hypnotist_actor: ['Bela Lugosi'],
+          subject_character: ['Stella Saunders', 'Betty'],
+          subject_actor: ['Louise Currie', 'Wanda McKay'],
+          hypnotist_role: ['Mad Scientist', 'Cult Leader'],
+          realism_score: 1,
+          film_tier: "So-Bad-It's-Good / Camp",
+          induction_method: ['Voice / Eye Contact', 'Music / Sound'],
+          purpose_effect: ['Mind Control / Assassin'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: 'https://tubitv.com',
+          streaming_platforms: ['Tubi', 'Internet Archive', 'Plex'],
+          poster_url: ''
+        },
+        {
+          id: 18,
+          title: 'Spellbound',
+          alt_titles: '',
+          release_year: 1945,
+          decade: '1940s',
+          imdb_id: 'tt0038109',
+          tmdb_id: '',
+          genres: ['Mystery', 'Thriller', 'Film-Noir'],
+          adult_flag: false,
+          hypnosis_weight: 'Major Subplot',
+          hypnosis_summary: 'A psychoanalyst uses dream analysis and hypnotic-style regression to unlock the repressed memories of an amnesiac doctor accused of murder.',
+          hypnotist_character: ['Dr. Constance Petersen', 'Dr. Alex Brulov'],
+          hypnotist_actor: ['Ingrid Bergman', 'Michael Chekhov'],
+          subject_character: ['John Ballantyne'],
+          subject_actor: ['Gregory Peck'],
+          hypnotist_role: ['Psychiatrist/Doctor'],
+          realism_score: 3,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Therapeutic / Trauma', 'Memory Erasure / Implantation'],
+          trope_markers: ['Post-Hypnotic Trigger Word'],
+          watch_links: '',
+          streaming_platforms: ['Prime Video', 'Apple TV', 'Kanopy'],
+          poster_url: ''
+        },
+        {
+          id: 19,
+          title: 'The Court Jester',
+          alt_titles: '',
+          release_year: 1955,
+          decade: '1950s',
+          imdb_id: 'tt0049096',
+          tmdb_id: '',
+          genres: ['Comedy', 'Adventure', 'Musical'],
+          adult_flag: false,
+          hypnosis_weight: 'Major Subplot',
+          hypnosis_summary: 'A royal witch hypnotizes a bumbling fake jester so that a snap of the fingers instantly toggles him between a cowardly fool and a fearless swashbuckler.',
+          hypnotist_character: ['Griselda'],
+          hypnotist_actor: ['Mildred Natwick'],
+          subject_character: ['Hubert Hawkins'],
+          subject_actor: ['Danny Kaye'],
+          hypnotist_role: ['Alien/Supernatural'],
+          realism_score: 1,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Stage Comedy / Embarrassment', 'Mind Control / Assassin'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Failed / Backfired Hypnosis'],
+          watch_links: '',
+          streaming_platforms: ['Prime Video', 'Apple TV'],
+          poster_url: ''
+        },
+        {
+          id: 20,
+          title: 'Horrors of the Black Museum',
+          alt_titles: '',
+          release_year: 1959,
+          decade: '1950s',
+          imdb_id: 'tt0052905',
+          tmdb_id: '',
+          genres: ['Horror', 'Mystery'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A sadistic true-crime writer secretly hypnotizes and drugs his young assistant into committing gruesome murders with antique torture devices for his books.',
+          hypnotist_character: ['Edmond Bancroft'],
+          hypnotist_actor: ['Michael Gough'],
+          subject_character: ['Rick'],
+          subject_actor: ['Graham Curnow'],
+          hypnotist_role: ['Mad Scientist'],
+          realism_score: 1,
+          film_tier: 'Cult/Indie',
+          induction_method: ['Drugs + Suggestion', 'Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin'],
+          trope_markers: ['Blank Stare / Zombie Walk', 'Post-Hypnotic Trigger Word'],
+          watch_links: '',
+          streaming_platforms: ['Tubi', 'Prime Video', 'Shudder'],
+          poster_url: ''
+        },
+        {
+          id: 21,
+          title: 'The Incredibly Strange Creatures Who Stopped Living and Became Mixed-Up Zombies!!?',
+          alt_titles: 'Diabolical Dr. Voodoo',
+          release_year: 1964,
+          decade: '1960s',
+          imdb_id: 'tt0057181',
+          tmdb_id: '',
+          genres: ['Horror', 'Musical'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A vindictive carnival fortune teller uses a spinning spiral wheel to hypnotize a drifter into becoming a mindless killer.',
+          hypnotist_character: ['Madame Estrella'],
+          hypnotist_actor: ["Brett O'Hara"],
+          subject_character: ['Jerry'],
+          subject_actor: ['Ray Dennis Steckler'],
+          hypnotist_role: ['Stage Magician', 'Cult Leader'],
+          realism_score: 1,
+          film_tier: "So-Bad-It's-Good / Camp",
+          induction_method: ['Spinning Spiral / Wheel', 'Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin'],
+          trope_markers: ['Blank Stare / Zombie Walk', 'Swirling Eyes VFX'],
+          watch_links: '',
+          streaming_platforms: ['Tubi', 'Plex', 'YouTube'],
+          poster_url: ''
+        },
+        {
+          id: 22,
+          title: 'The Psycho Lover',
+          alt_titles: 'The Loving Killer',
+          release_year: 1970,
+          decade: '1970s',
+          imdb_id: 'tt0066257',
+          tmdb_id: '',
+          genres: ['Horror', 'Thriller', 'Adult'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A corrupt psychiatrist hypnotizes an unstable, violent patient into murdering his wife so he can run off with his mistress.',
+          hypnotist_character: ['Dr. Jason'],
+          hypnotist_actor: ['Lawrence Montaigne'],
+          subject_character: ['Greg'],
+          subject_actor: ['John Lawrence'],
+          hypnotist_role: ['Psychiatrist/Doctor'],
+          realism_score: 1,
+          film_tier: 'Grindhouse/Exploitation',
+          induction_method: ['Voice / Eye Contact', 'Swinging Watch / Pendulum'],
+          purpose_effect: ['Mind Control / Assassin', 'Erotic / Seduction'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Specialty / Adult VOD', 'Tubi'],
+          poster_url: ''
+        },
+        {
+          id: 23,
+          title: 'Cure',
+          alt_titles: 'Kyua',
+          release_year: 1997,
+          decade: '1990s',
+          imdb_id: 'tt0123948',
+          tmdb_id: '',
+          genres: ['Horror', 'Mystery', 'Thriller', 'Crime'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'An amnesiac drifter uses quiet conversational hypnosis, lighter flames, and dripping water to compel ordinary Tokyo citizens to commit inexplicable murders.',
+          hypnotist_character: ['Kunio Mamiya'],
+          hypnotist_actor: ['Masato Hagiwara'],
+          subject_character: ['Kenichi Takabe', 'Fumie Takabe'],
+          subject_actor: ['Koji Yakusho', 'Anna Nakagawa'],
+          hypnotist_role: ['Accidental Amateur', 'Cult Leader'],
+          realism_score: 4,
+          film_tier: 'Cult/Indie',
+          induction_method: ['Voice / Eye Contact', 'Teacup / Everyday Object'],
+          purpose_effect: ['Mind Control / Assassin'],
+          trope_markers: ['Post-Hypnotic Trigger Word', 'Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Kanopy', 'Prime Video', 'Apple TV'],
+          poster_url: ''
+        },
+        {
+          id: 24,
+          title: 'Oldboy',
+          alt_titles: 'Oldeuboi',
+          release_year: 2003,
+          decade: '2000s',
+          imdb_id: 'tt0364569',
+          tmdb_id: '',
+          genres: ['Thriller', 'Mystery', 'Drama', 'Action'],
+          adult_flag: false,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A vengeful mastermind hires a clinical hypnotist to plant deep post-hypnotic triggers in a prisoner, orchestrating every choice he makes after his release.',
+          hypnotist_character: ['Mr. Han'],
+          hypnotist_actor: ['Lee Seung-shin'],
+          subject_character: ['Oh Dae-su', 'Mi-do'],
+          subject_actor: ['Choi Min-sik', 'Kang Hye-jung'],
+          hypnotist_role: ['Psychiatrist/Doctor'],
+          realism_score: 2,
+          film_tier: 'Mainstream Classic',
+          induction_method: ['Voice / Eye Contact', 'Music / Sound'],
+          purpose_effect: ['Mind Control / Assassin', 'Memory Erasure / Implantation'],
+          trope_markers: ['Post-Hypnotic Trigger Word'],
+          watch_links: '',
+          streaming_platforms: ['Netflix', 'Prime Video', 'Apple TV'],
+          poster_url: ''
+        },
+        {
+          id: 25,
+          title: 'Late Night with the Devil',
+          alt_titles: '',
+          release_year: 2023,
+          decade: '2020s',
+          imdb_id: 'tt14966898',
+          tmdb_id: '',
+          genres: ['Horror', 'Thriller'],
+          adult_flag: false,
+          hypnosis_weight: 'Major Subplot',
+          hypnosis_summary: 'During a live 1977 Halloween talk show broadcast, a skeptical ex-magician uses mass hypnosis on the studio audience and sidekick to debunk a supernatural guest—with terrifying results.',
+          hypnotist_character: ['Carmichael Haig'],
+          hypnotist_actor: ['Ian Bliss'],
+          subject_character: ['Gus McConnell'],
+          subject_actor: ['Rhys Auteri'],
+          hypnotist_role: ['Stage Magician'],
+          realism_score: 3,
+          film_tier: 'Cult/Indie',
+          induction_method: ['Voice / Eye Contact', 'Swinging Watch / Pendulum'],
+          purpose_effect: ['Mass Hypnosis', 'Stage Comedy / Embarrassment'],
+          trope_markers: ['Failed / Backfired Hypnosis'],
+          watch_links: '',
+          streaming_platforms: ['Shudder', 'Hulu', 'Prime Video', 'Apple TV'],
+          poster_url: ''
+        }
+      ];
+
+      /* =====================================================================
+         2. LIVE CATALOG & STATE
+         ===================================================================== */
+      let movies = [];
+      let watchlist = new Set();
+      let editingMovieId = null;
+
+      const state = {
+        activeView: 'catalog',
+        search: '',
+        actorSearch: '',
+        actorRoleFilter: 'all',
+        includeAdult: false,
+        adultConfirmed: false,
+        sort: 'year-asc',
+        activePreset: 'all',
+        filters: {
+          decades: new Set(),
+          tiers: new Set(),
+          weights: new Set(),
+          genres: new Set(),
+          streaming: new Set(),
+          induction: new Set(),
+          purpose: new Set(),
+          role: new Set(),
+          minRealism: 1
+        }
+      };
+
+      const FREE_PLATFORMS = ['Tubi', 'Internet Archive', 'Plex', 'Kanopy', 'YouTube'];
+
+      const PRESETS = [
+        { id: 'all', label: 'All Films' },
+        { id: 'free', label: 'Free to Stream' },
+        { id: 'silent', label: 'Silent Era' },
+        { id: 'bmovies', label: '1950s–60s B-Movies' },
+        { id: 'stage', label: 'Stage Hypnotists' },
+        { id: 'spiral', label: 'Spinning Spiral / Watch' },
+        { id: 'pastlife', label: 'Past-Life Regression' }
+      ];
+
+      /* =====================================================================
+         3. DOM ELEMENT REFERENCES
+         ===================================================================== */
+      const els = {
+        logoResetBtn: document.getElementById('logoResetBtn'),
+        globalSearch: document.getElementById('globalSearch'),
+        clearSearchBtn: document.getElementById('clearSearchBtn'),
+        openSubmitModalBtn: document.getElementById('openSubmitModalBtn'),
+        openCsvModalBtn: document.getElementById('openCsvModalBtn'),
+        adultToggleBtn: document.getElementById('adultToggleBtn'),
+        adultToggleDot: document.getElementById('adultToggleDot'),
+        adultToggleLabel: document.getElementById('adultToggleLabel'),
+        presetHeroSection: document.getElementById('presetHeroSection'),
+        presetPills: document.getElementById('presetPills'),
+        catalogView: document.getElementById('catalogView'),
+        watchlistBanner: document.getElementById('watchlistBanner'),
+        backToCatalogFromWatchlist: document.getElementById('backToCatalogFromWatchlist'),
+        actorsView: document.getElementById('actorsView'),
+        actorSearchInput: document.getElementById('actorSearchInput'),
+        actorRoleFilter: document.getElementById('actorRoleFilter'),
+        actorsGrid: document.getElementById('actorsGrid'),
+        mobileFilterOpenBtn: document.getElementById('mobileFilterOpenBtn'),
+        mobileFilterCloseBtn: document.getElementById('mobileFilterCloseBtn'),
+        mobileFilterBackdrop: document.getElementById('mobileFilterBackdrop'),
+        filterSidebar: document.getElementById('filterSidebar'),
+        sidebarClearAll: document.getElementById('sidebarClearAll'),
+        filterDecade: document.getElementById('filterDecade'),
+        filterTier: document.getElementById('filterTier'),
+        filterWeight: document.getElementById('filterWeight'),
+        filterGenre: document.getElementById('filterGenre'),
+        filterStreaming: document.getElementById('filterStreaming'),
+        toggleAdvancedBtn: document.getElementById('toggleAdvancedBtn'),
+        advancedChevron: document.getElementById('advancedChevron'),
+        advancedFiltersBody: document.getElementById('advancedFiltersBody'),
+        filterInduction: document.getElementById('filterInduction'),
+        filterPurpose: document.getElementById('filterPurpose'),
+        filterRole: document.getElementById('filterRole'),
+        filterRealism: document.getElementById('filterRealism'),
+        realismSliderVal: document.getElementById('realismSliderVal'),
+        resultCount: document.getElementById('resultCount'),
+        totalAvailableCount: document.getElementById('totalAvailableCount'),
+        sortSelect: document.getElementById('sortSelect'),
+        activeFilterChips: document.getElementById('activeFilterChips'),
+        moviesGrid: document.getElementById('moviesGrid'),
+        emptyState: document.getElementById('emptyState'),
+        emptyResetBtn: document.getElementById('emptyResetBtn'),
+        footerCatalogStats: document.getElementById('footerCatalogStats'),
+        detailModal: document.getElementById('detailModal'),
+        detailModalContent: document.getElementById('detailModalContent'),
+        submitModal: document.getElementById('submitModal'),
+        submitModalTitle: document.getElementById('submitModalTitle'),
+        submitModalSubtitle: document.getElementById('submitModalSubtitle'),
+        submitFilmBtn: document.getElementById('submitFilmBtn'),
+        closeSubmitModalBtn: document.getElementById('closeSubmitModalBtn'),
+        cancelSubmitBtn: document.getElementById('cancelSubmitBtn'),
+        submitFilmForm: document.getElementById('submitFilmForm'),
+        csvModal: document.getElementById('csvModal'),
+        closeCsvModalBtn: document.getElementById('closeCsvModalBtn'),
+        tmdbApiKeyInput: document.getElementById('tmdbApiKeyInput'),
+        fetchPostersBtn: document.getElementById('fetchPostersBtn'),
+        fetchPostersStatus: document.getElementById('fetchPostersStatus'),
+        csvExportCount: document.getElementById('csvExportCount'),
+        exportCsvBtn: document.getElementById('exportCsvBtn'),
+        csvDropZone: document.getElementById('csvDropZone'),
+        csvFileInput: document.getElementById('csvFileInput'),
+        resetDefaultDataBtn: document.getElementById('resetDefaultDataBtn'),
+        ageModal: document.getElementById('ageModal'),
+        ageCancelBtn: document.getElementById('ageCancelBtn'),
+        ageConfirmBtn: document.getElementById('ageConfirmBtn'),
+        toastContainer: document.getElementById('toastContainer')
+      };
+
+      /* =====================================================================
+         4. UTILITIES & PERSISTENCE
+         ===================================================================== */
+      function escapeHtml(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      function splitTags(val) {
+        if (Array.isArray(val)) return val.map(s => String(s).trim()).filter(Boolean);
+        return String(val ?? '')
+          .split(';')
+          .map(s => s.trim())
+          .filter(Boolean);
+      }
+
+      function computeDecade(year) {
+        const y = parseInt(year, 10);
+        if (isNaN(y)) return 'Unknown';
+        return `${Math.floor(y / 10) * 10}s`;
+      }
+
+      function nextMovieId() {
+        return movies.reduce((max, m) => Math.max(max, Number(m.id) || 0), 0) + 1;
+      }
+
+      function cloneDefaultMovies() {
+        return JSON.parse(JSON.stringify(DEFAULT_MOVIES));
+      }
+
+      function loadMovies() {
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              movies = parsed.map((m, idx) => ({
+                ...m,
+                id: Number(m.id) || idx + 1,
+                genres: splitTags(m.genres),
+                hypnotist_character: splitTags(m.hypnotist_character),
+                hypnotist_actor: splitTags(m.hypnotist_actor),
+                subject_character: splitTags(m.subject_character),
+                subject_actor: splitTags(m.subject_actor),
+                hypnotist_role: splitTags(m.hypnotist_role),
+                induction_method: splitTags(m.induction_method),
+                purpose_effect: splitTags(m.purpose_effect),
+                trope_markers: splitTags(m.trope_markers),
+                streaming_platforms: splitTags(m.streaming_platforms),
+                poster_url: String(m.poster_url || '').trim()
+              }));
+              return;
+            }
+          }
+        } catch (err) {
+          console.warn('Could not load saved catalog, using defaults:', err);
+        }
+        movies = cloneDefaultMovies();
+      }
+
+      function saveMovies() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(movies));
+        } catch (err) {
+          console.warn('Could not save to localStorage:', err);
+        }
+        els.footerCatalogStats.textContent = `${movies.length} entries in local catalog`;
+        els.csvExportCount.textContent = movies.length;
+      }
+
+      function loadWatchlist() {
+        try {
+          const saved = localStorage.getItem(WATCHLIST_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (Array.isArray(parsed)) {
+              watchlist = new Set(parsed.map(Number));
+              return;
+            }
+          }
+        } catch (err) {
+          console.warn('Could not load watchlist:', err);
+        }
+        watchlist = new Set();
+      }
+
+      function saveWatchlist() {
+        try {
+          localStorage.setItem(WATCHLIST_KEY, JSON.stringify(Array.from(watchlist)));
+        } catch (err) {
+          console.warn('Could not save watchlist:', err);
+        }
+        updateWatchlistBadges();
+      }
+
+      function updateWatchlistBadges() {
+        const count = watchlist.size;
+        document.querySelectorAll('.watchlist-count-badge').forEach(badge => {
+          badge.textContent = count;
+          badge.classList.toggle('hidden', count === 0);
+        });
+      }
+
+      function toggleWatchlist(movieId) {
+        const id = Number(movieId);
+        const movie = movies.find(m => m.id === id);
+        if (watchlist.has(id)) {
+          watchlist.delete(id);
+          showToast(`Removed "${movie?.title || 'Film'}" from your Watchlist.`, 'info');
+        } else {
+          watchlist.add(id);
+          showToast(`Saved "${movie?.title || 'Film'}" to your Watchlist!`);
+        }
+        saveWatchlist();
+        renderGrid();
+      }
+
+      function showToast(message, type = 'success') {
+        const colors = {
+          success: 'bg-emerald-950/95 border-emerald-500/50 text-emerald-200',
+          info: 'bg-obsidian-elevated/95 border-hypno-violet/60 text-slate-100',
+          error: 'bg-rose-950/95 border-rose-500/50 text-rose-200'
+        };
+        const toast = document.createElement('div');
+        toast.className = `pointer-events-auto px-4 py-3 rounded-xl border text-xs font-semibold shadow-xl backdrop-blur-md transition-all duration-300 ${colors[type] || colors.info}`;
+        toast.textContent = message;
+        els.toastContainer.appendChild(toast);
+        setTimeout(() => {
+          toast.classList.add('opacity-0', 'translate-y-2');
+          setTimeout(() => toast.remove(), 300);
+        }, 3200);
+      }
+
+      function closeModal(modalEl) {
+        modalEl.classList.add('hidden');
+        const anyOpen = [els.detailModal, els.submitModal, els.csvModal, els.ageModal].some(
+          m => !m.classList.contains('hidden')
+        );
+        if (!anyOpen) document.body.classList.remove('overflow-hidden');
+      }
+
+      function switchView(viewName) {
+        state.activeView = viewName;
+
+        document.querySelectorAll('.nav-view-btn').forEach(btn => {
+          const isActive = btn.dataset.navView === viewName;
+          if (isActive) {
+            btn.classList.add('bg-hypno-violet', 'text-white');
+            btn.classList.remove('text-slate-400', 'hover:text-white');
+          } else {
+            btn.classList.remove('bg-hypno-violet', 'text-white');
+            btn.classList.add('text-slate-400', 'hover:text-white');
+          }
+        });
+
+        if (viewName === 'actors') {
+          els.presetHeroSection.classList.add('hidden');
+          els.catalogView.classList.add('hidden');
+          els.actorsView.classList.remove('hidden');
+          renderActorsDirectory();
+        } else {
+          els.actorsView.classList.add('hidden');
+          els.catalogView.classList.remove('hidden');
+          if (viewName === 'watchlist') {
+            els.presetHeroSection.classList.add('hidden');
+            els.watchlistBanner.classList.remove('hidden');
+          } else {
+            els.presetHeroSection.classList.remove('hidden');
+            els.watchlistBanner.classList.add('hidden');
+          }
+          renderGrid();
+        }
+      }
+
+      /* =====================================================================
+         5. STREAMING & POSTER STYLING HELPERS
+         ===================================================================== */
+      function getPlatformStyle(name) {
+        const map = {
+          'Tubi': 'bg-orange-500/15 text-orange-300 border-orange-500/35',
+          'Internet Archive': 'bg-emerald-500/15 text-emerald-300 border-emerald-500/35',
+          'Prime Video': 'bg-sky-500/15 text-sky-300 border-sky-500/35',
+          'Shudder': 'bg-red-500/15 text-red-300 border-red-500/35',
+          'Peacock': 'bg-amber-500/15 text-amber-300 border-amber-500/35',
+          'Hulu': 'bg-lime-500/15 text-lime-300 border-lime-500/35',
+          'Netflix': 'bg-rose-600/20 text-rose-300 border-rose-500/40',
+          'Plex': 'bg-yellow-500/15 text-yellow-300 border-yellow-500/35',
+          'Kanopy': 'bg-teal-500/15 text-teal-300 border-teal-500/35',
+          'YouTube': 'bg-red-500/15 text-red-300 border-red-500/35',
+          'Apple TV': 'bg-slate-500/20 text-slate-200 border-slate-500/40',
+          'Specialty / Adult VOD': 'bg-pink-500/15 text-pink-300 border-pink-500/35'
+        };
+        return map[name] || 'bg-obsidian-elevated text-slate-300 border-obsidian-border';
+      }
+
+      function getPlatformSearchUrl(platform, movieTitle) {
+        const q = encodeURIComponent(movieTitle);
+        switch (platform) {
+          case 'Tubi': return `https://tubitv.com/search/${q}`;
+          case 'Internet Archive': return `https://archive.org/search?query=${q}`;
+          case 'Prime Video': return `https://www.amazon.com/s?k=${q}&i=instant-video`;
+          case 'Shudder': return `https://www.shudder.com/search?q=${q}`;
+          case 'Peacock': return `https://www.peacocktv.com/search?q=${q}`;
+          case 'Hulu': return `https://www.hulu.com/search?q=${q}`;
+          case 'Netflix': return `https://www.netflix.com/search?q=${q}`;
+          case 'Plex': return `https://watch.plex.tv/search?q=${q}`;
+          case 'Kanopy': return `https://www.kanopy.com/en/search?query=${q}`;
+          case 'YouTube': return `https://www.youtube.com/results?search_query=${q}+full+movie`;
+          case 'Apple TV': return `https://tv.apple.com/search?term=${q}`;
+          default: return `https://www.justwatch.com/us/search?q=${q}`;
+        }
+      }
+
+      function getTierTheme(movie) {
+        if (movie.adult_flag || movie.film_tier === 'Adult/Erotic') {
+          return {
+            gradient: 'from-rose-950 via-fuchsia-950 to-obsidian-bg',
+            badge: 'bg-rose-950/80 text-rose-200 border-rose-500/40',
+            spiral: 'text-rose-400/30'
+          };
+        }
+        switch (movie.film_tier) {
+          case "So-Bad-It's-Good / Camp":
+            return {
+              gradient: 'from-amber-950 via-purple-950 to-obsidian-bg',
+              badge: 'bg-amber-950/80 text-amber-200 border-amber-500/40',
+              spiral: 'text-amber-400/30'
+            };
+          case 'Grindhouse/Exploitation':
+            return {
+              gradient: 'from-red-950 via-stone-950 to-obsidian-bg',
+              badge: 'bg-red-950/80 text-red-200 border-red-500/40',
+              spiral: 'text-red-400/30'
+            };
+          case 'Cult/Indie':
+            return {
+              gradient: 'from-indigo-950 via-violet-950 to-obsidian-bg',
+              badge: 'bg-indigo-950/80 text-indigo-200 border-indigo-500/40',
+              spiral: 'text-indigo-400/30'
+            };
+          default:
+            return {
+              gradient: 'from-violet-950 via-slate-900 to-obsidian-bg',
+              badge: 'bg-violet-950/80 text-violet-200 border-hypno-violet/50',
+              spiral: 'text-hypno-violetSoft/30'
+            };
+        }
+      }
+
+      function renderPosterMarkup(movie, size = 'card') {
+        const theme = getTierTheme(movie);
+        const heightClass = size === 'modal' ? 'aspect-[2/3] max-h-96' : 'aspect-[3/4]';
+        const blurClass = movie.adult_flag ? 'blur-md group-hover:blur-0 transition-all duration-300' : '';
+        const hasPoster = Boolean(movie.poster_url && movie.poster_url.trim());
+
+        return `
+          <div class="relative ${heightClass} w-full rounded-xl overflow-hidden bg-gradient-to-br ${theme.gradient} border border-white/10 flex flex-col items-center justify-center p-4 text-center select-none">
+            <!-- Hypnotic Spiral Fallback (visible when no poster URL or if image fails) -->
+            <svg class="w-24 h-24 ${theme.spiral} ${blurClass}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+              <path d="M50 50c0-5 4-9 9-9s9 4 9 9c0 10-8 18-18 18s-18-8-18-18c0-15 12-27 27-27s27 12 27 27c0 20-16 36-36 36S14 70 14 50c0-25 20-45 45-45" />
+            </svg>
+
+            ${hasPoster ? `
+              <img
+                src="${escapeHtml(movie.poster_url)}"
+                alt="${escapeHtml(movie.title)} (${movie.release_year}) movie poster"
+                loading="lazy"
+                onerror="this.style.display='none'"
+                class="absolute inset-0 w-full h-full object-cover z-10 ${blurClass} group-hover:scale-105 transition-transform duration-300"
+              />
+              <div class="absolute inset-0 z-10 bg-gradient-to-t from-black/85 via-transparent to-black/60 pointer-events-none"></div>
+            ` : ''}
+
+            <div class="absolute top-2.5 right-2.5 flex items-center gap-1.5 z-20">
+              ${movie.adult_flag ? '<span class="px-2 py-0.5 rounded-md bg-rose-600/90 text-white text-[10px] font-extrabold tracking-wide shadow">18+</span>' : ''}
+              <span class="px-2 py-0.5 rounded-md border text-[10px] font-semibold backdrop-blur-md shadow ${theme.badge}">
+                ${escapeHtml(movie.film_tier)}
+              </span>
+            </div>
+
+            <div class="absolute bottom-2.5 left-3 right-3 z-20 flex items-center justify-between text-[11px] font-semibold text-slate-100 drop-shadow">
+              <span>${escapeHtml(movie.decade)}</span>
+              <span>Realism ${movie.realism_score}/5</span>
+            </div>
+          </div>
+        `;
+      }
+
+      /* =====================================================================
+         6. SIDEBAR & PRESET RENDERING
+         ===================================================================== */
+      function collectFacetCounts(pool, extractor) {
+        const counts = new Map();
+        pool.forEach(m => {
+          const vals = extractor(m);
+          vals.forEach(v => {
+            if (!v) return;
+            counts.set(v, (counts.get(v) || 0) + 1);
+          });
+        });
+        return Array.from(counts.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+      }
+
+      function renderCheckboxList(container, entries, selectedSet, filterKey) {
+        if (entries.length === 0) {
+          container.innerHTML = '<p class="text-xs text-slate-500">No options available</p>';
+          return;
+        }
+        container.innerHTML = entries.map(([value, count]) => {
+          const checked = selectedSet.has(value) ? 'checked' : '';
+          return `
+            <label class="flex items-center justify-between gap-2 text-xs text-slate-300 hover:text-white cursor-pointer py-0.5">
+              <span class="flex items-center gap-2 min-w-0">
+                <input
+                  type="checkbox"
+                  data-filter-key="${filterKey}"
+                  value="${escapeHtml(value)}"
+                  ${checked}
+                  class="rounded accent-violet-500 cursor-pointer shrink-0"
+                />
+                <span class="truncate">${escapeHtml(value)}</span>
+              </span>
+              <span class="text-[11px] text-slate-500 shrink-0">${count}</span>
+            </label>
+          `;
+        }).join('');
+      }
+
+      function renderSidebarOptions() {
+        const pool = state.includeAdult ? movies : movies.filter(m => !m.adult_flag);
+
+        renderCheckboxList(els.filterDecade, collectFacetCounts(pool, m => [m.decade]), state.filters.decades, 'decades');
+        renderCheckboxList(els.filterTier, collectFacetCounts(pool, m => [m.film_tier]), state.filters.tiers, 'tiers');
+        renderCheckboxList(els.filterWeight, collectFacetCounts(pool, m => [m.hypnosis_weight]), state.filters.weights, 'weights');
+        renderCheckboxList(els.filterGenre, collectFacetCounts(pool, m => m.genres), state.filters.genres, 'genres');
+        renderCheckboxList(els.filterStreaming, collectFacetCounts(pool, m => m.streaming_platforms || []), state.filters.streaming, 'streaming');
+        renderCheckboxList(els.filterInduction, collectFacetCounts(pool, m => m.induction_method), state.filters.induction, 'induction');
+        renderCheckboxList(els.filterPurpose, collectFacetCounts(pool, m => m.purpose_effect), state.filters.purpose, 'purpose');
+        renderCheckboxList(els.filterRole, collectFacetCounts(pool, m => m.hypnotist_role), state.filters.role, 'role');
+
+        els.filterRealism.value = String(state.filters.minRealism);
+        els.realismSliderVal.textContent = state.filters.minRealism === 1 ? 'Any (1+)' : `${state.filters.minRealism}+ / 5`;
+      }
+
+      function renderPresets() {
+        els.presetPills.innerHTML = PRESETS.map(p => {
+          const active = state.activePreset === p.id;
+          const cls = active
+            ? 'bg-hypno-violet text-white border-hypno-violet shadow-sm shadow-hypno-violet/30'
+            : 'bg-obsidian-surface/85 text-slate-300 border-obsidian-border hover:border-hypno-violet/60 hover:text-white';
+          return `
+            <button type="button" data-preset="${p.id}" class="px-3.5 py-1.5 rounded-full border text-xs font-semibold transition-all ${cls}">
+              ${escapeHtml(p.label)}
+            </button>
+          `;
+        }).join('');
+      }
+
+      function applyPreset(presetId) {
+        clearAllFilters(false);
+        state.activePreset = presetId;
+
+        if (presetId === 'free') {
+          FREE_PLATFORMS.forEach(p => state.filters.streaming.add(p));
+        } else if (presetId === 'silent') {
+          state.filters.genres.add('Silent');
+        } else if (presetId === 'bmovies') {
+          state.filters.tiers.add("So-Bad-It's-Good / Camp");
+        } else if (presetId === 'stage') {
+          state.filters.role.add('Stage Magician');
+        } else if (presetId === 'spiral') {
+          state.filters.induction.add('Spinning Spiral / Wheel');
+          state.filters.induction.add('Swinging Watch / Pendulum');
+        } else if (presetId === 'pastlife') {
+          state.filters.purpose.add('Past-Life Regression');
+        }
+
+        renderPresets();
+        renderSidebarOptions();
+        renderGrid();
+      }
+
+      function clearAllFilters(reRender = true) {
+        state.search = '';
+        state.activePreset = 'all';
+        els.globalSearch.value = '';
+        els.clearSearchBtn.classList.add('hidden');
+        Object.keys(state.filters).forEach(k => {
+          if (state.filters[k] instanceof Set) state.filters[k].clear();
+        });
+        state.filters.minRealism = 1;
+
+        if (reRender) {
+          renderPresets();
+          renderSidebarOptions();
+          renderGrid();
+        }
+      }
+
+      function updateAdultToggleUI() {
+        els.adultToggleBtn.setAttribute('aria-pressed', String(state.includeAdult));
+        if (state.includeAdult) {
+          els.adultToggleBtn.className = 'inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl border text-xs font-semibold transition-all bg-rose-500/15 border-rose-500/50 text-rose-200 hover:bg-rose-500/25';
+          els.adultToggleDot.className = 'w-2 h-2 rounded-full bg-rose-400';
+          els.adultToggleLabel.textContent = '18+ ON';
+        } else {
+          els.adultToggleBtn.className = 'inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl border text-xs font-semibold transition-all bg-obsidian-surface/90 border-obsidian-border text-slate-400 hover:text-slate-200 hover:border-slate-600';
+          els.adultToggleDot.className = 'w-2 h-2 rounded-full bg-slate-500';
+          els.adultToggleLabel.textContent = '18+ OFF';
+        }
+      }
+
+      /* =====================================================================
+         7. FILTERING, SORTING & GRID RENDERING
+         ===================================================================== */
+      function getFilteredMovies() {
+        const q = state.search.trim().toLowerCase();
+        const f = state.filters;
+
+        const list = movies.filter(m => {
+          if (!state.includeAdult && m.adult_flag) return false;
+          if (state.activeView === 'watchlist' && !watchlist.has(m.id)) return false;
+
+          if (q) {
+            const haystack = [
+              m.title,
+              m.alt_titles,
+              String(m.release_year),
+              m.hypnosis_summary,
+              ...m.genres,
+              ...m.hypnotist_character,
+              ...m.hypnotist_actor,
+              ...m.subject_character,
+              ...m.subject_actor,
+              ...m.hypnotist_role,
+              ...m.induction_method,
+              ...m.purpose_effect,
+              ...m.trope_markers,
+              ...(m.streaming_platforms || [])
+            ].join(' ').toLowerCase();
+            if (!haystack.includes(q)) return false;
+          }
+
+          if (f.decades.size > 0 && !f.decades.has(m.decade)) return false;
+          if (f.tiers.size > 0 && !f.tiers.has(m.film_tier)) return false;
+          if (f.weights.size > 0 && !f.weights.has(m.hypnosis_weight)) return false;
+          if (f.genres.size > 0 && !m.genres.some(g => f.genres.has(g))) return false;
+          if (f.streaming.size > 0 && !(m.streaming_platforms || []).some(p => f.streaming.has(p))) return false;
+          if (f.induction.size > 0 && !m.induction_method.some(i => f.induction.has(i))) return false;
+          if (f.purpose.size > 0 && !m.purpose_effect.some(p => f.purpose.has(p))) return false;
+          if (f.role.size > 0 && !m.hypnotist_role.some(r => f.role.has(r))) return false;
+          if (Number(m.realism_score) < f.minRealism) return false;
+
+          return true;
+        });
+
+        list.sort((a, b) => {
+          switch (state.sort) {
+            case 'year-desc': return (b.release_year - a.release_year) || a.title.localeCompare(b.title);
+            case 'realism-desc': return (b.realism_score - a.realism_score) || (a.release_year - b.release_year);
+            case 'title-asc': return a.title.localeCompare(b.title);
+            default: return (a.release_year - b.release_year) || a.title.localeCompare(b.title);
+          }
+        });
+
+        return list;
+      }
+
+      function renderActiveChips() {
+        const chips = [];
+        if (state.search.trim()) {
+          chips.push({ label: `Search: "${state.search.trim()}"`, type: 'search', value: '' });
+        }
+        const setKeys = ['decades', 'tiers', 'weights', 'genres', 'streaming', 'induction', 'purpose', 'role'];
+        setKeys.forEach(key => {
+          state.filters[key].forEach(val => {
+            chips.push({ label: val, type: key, value: val });
+          });
+        });
+        if (state.filters.minRealism > 1) {
+          chips.push({ label: `Realism ${state.filters.minRealism}+`, type: 'minRealism', value: '' });
+        }
+
+        if (chips.length === 0) {
+          els.activeFilterChips.classList.add('hidden');
+          els.activeFilterChips.classList.remove('flex');
+          els.activeFilterChips.innerHTML = '';
+          return;
+        }
+
+        els.activeFilterChips.classList.remove('hidden');
+        els.activeFilterChips.classList.add('flex');
+        els.activeFilterChips.innerHTML = chips.map(c => `
+          <button
+            type="button"
+            data-remove-chip-type="${c.type}"
+            data-remove-chip-val="${escapeHtml(c.value)}"
+            class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-hypno-violet/15 border border-hypno-violet/40 text-xs font-medium text-hypno-violetSoft hover:bg-hypno-violet/25 hover:text-white transition-colors"
+          >
+            <span>${escapeHtml(c.label)}</span>
+            <span class="text-sm leading-none">&times;</span>
+          </button>
+        `).join('');
+      }
+
+      function renderGrid() {
+        const totalAvailable = state.activeView === 'watchlist'
+          ? movies.filter(m => watchlist.has(m.id) && (state.includeAdult || !m.adult_flag)).length
+          : (state.includeAdult ? movies.length : movies.filter(m => !m.adult_flag).length);
+
+        const filtered = getFilteredMovies();
+
+        els.resultCount.textContent = filtered.length;
+        els.totalAvailableCount.textContent = totalAvailable;
+
+        renderActiveChips();
+
+        if (filtered.length === 0) {
+          els.moviesGrid.innerHTML = '';
+          els.emptyState.classList.remove('hidden');
+          return;
+        }
+
+        els.emptyState.classList.add('hidden');
+
+        els.moviesGrid.innerHTML = filtered.map(movie => {
+          const hypActor = movie.hypnotist_actor[0] || 'Unknown';
+          const subActor = movie.subject_actor[0] || 'Unknown';
+          const isSaved = watchlist.has(movie.id);
+          const weightStyle = movie.hypnosis_weight === 'Central Plot'
+            ? 'bg-hypno-amber/15 text-hypno-amberSoft border-hypno-amber/30'
+            : 'bg-slate-800 text-slate-300 border-slate-700';
+
+          const platforms = movie.streaming_platforms || [];
+          const visiblePlatforms = platforms.slice(0, 3);
+          const extraPlatformsCount = platforms.length - visiblePlatforms.length;
+
+          return `
+            <article
+              data-movie-id="${movie.id}"
+              tabindex="0"
+              role="button"
+              aria-label="Open details for ${escapeHtml(movie.title)}"
+              class="relative group bg-obsidian-surface/85 backdrop-blur-sm border border-obsidian-border rounded-2xl p-3.5 flex flex-col hover:border-hypno-violet/60 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-black/50 transition-all duration-200 cursor-pointer focus:outline-none focus:ring-2 focus:ring-hypno-violet/60"
+            >
+              <!-- Watchlist Quick Bookmark Button -->
+              <button
+                type="button"
+                data-watchlist-toggle="${movie.id}"
+                title="${isSaved ? 'Remove from Watchlist' : 'Add to Watchlist'}"
+                aria-label="${isSaved ? 'Remove from Watchlist' : 'Add to Watchlist'}"
+                class="absolute top-6 left-6 z-30 w-8 h-8 rounded-lg border backdrop-blur-md flex items-center justify-center transition-all ${isSaved ? 'bg-hypno-amber text-obsidian-bg border-hypno-amber shadow-md' : 'bg-black/60 text-slate-300 border-white/15 hover:border-hypno-amber/70 hover:text-hypno-amberSoft'}"
+              >
+                <span class="text-sm leading-none">${isSaved ? '&#9733;' : '&#9734;'}</span>
+              </button>
+
+              ${renderPosterMarkup(movie, 'card')}
+
+              <div class="pt-3.5 flex-1 flex flex-col">
+                <div class="flex items-start justify-between gap-2 mb-1">
+                  <h3 class="text-sm font-bold text-white group-hover:text-hypno-violetSoft transition-colors line-clamp-2">
+                    ${escapeHtml(movie.title)} <span class="font-medium text-slate-400">(${movie.release_year})</span>
+                  </h3>
+                </div>
+
+                <div class="flex flex-wrap items-center gap-1.5 mb-2.5">
+                  <span class="px-2 py-0.5 rounded-md border text-[10px] font-semibold ${weightStyle}">
+                    ${escapeHtml(movie.hypnosis_weight)}
+                  </span>
+                  ${movie.genres.slice(0, 2).map(g => `
+                    <span class="px-2 py-0.5 rounded-md bg-obsidian-elevated text-[10px] font-medium text-slate-300">
+                      ${escapeHtml(g)}
+                    </span>
+                  `).join('')}
+                </div>
+
+                <p class="text-xs text-slate-400 line-clamp-2 mb-3 flex-1">
+                  ${escapeHtml(movie.hypnosis_summary)}
+                </p>
+
+                <div class="pt-2.5 border-t border-obsidian-border/80 space-y-2">
+                  <div class="text-[11px] text-slate-300 truncate">
+                    <span class="text-hypno-violetSoft font-semibold">${escapeHtml(hypActor)}</span>
+                    <span class="text-slate-500 mx-1">&rarr;</span>
+                    <span class="text-hypno-amberSoft font-semibold">${escapeHtml(subActor)}</span>
+                  </div>
+
+                  ${visiblePlatforms.length > 0 ? `
+                    <div class="flex flex-wrap items-center gap-1">
+                      ${visiblePlatforms.map(p => `
+                        <span class="px-1.5 py-0.5 rounded border text-[10px] font-semibold ${getPlatformStyle(p)}">
+                          ${escapeHtml(p)}
+                        </span>
+                      `).join('')}
+                      ${extraPlatformsCount > 0 ? `<span class="text-[10px] text-slate-400 font-medium">+${extraPlatformsCount}</span>` : ''}
+                    </div>
+                  ` : ''}
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      /* =====================================================================
+         7B. ACTORS & HYPNOTISTS DIRECTORY VIEW
+         ===================================================================== */
+      function renderActorsDirectory() {
+        const pool = state.includeAdult ? movies : movies.filter(m => !m.adult_flag);
+        const actorMap = new Map();
+
+        pool.forEach(m => {
+          (m.hypnotist_actor || []).forEach(name => {
+            if (!name || name.toLowerCase() === 'uncredited') return;
+            if (!actorMap.has(name)) actorMap.set(name, { name, hypnotistCount: 0, subjectCount: 0, films: [] });
+            const entry = actorMap.get(name);
+            entry.hypnotistCount++;
+            if (!entry.films.some(f => f.id === m.id)) entry.films.push(m);
+          });
+          (m.subject_actor || []).forEach(name => {
+            if (!name || name.toLowerCase() === 'uncredited') return;
+            if (!actorMap.has(name)) actorMap.set(name, { name, hypnotistCount: 0, subjectCount: 0, films: [] });
+            const entry = actorMap.get(name);
+            entry.subjectCount++;
+            if (!entry.films.some(f => f.id === m.id)) entry.films.push(m);
+          });
+        });
+
+        const q = state.actorSearch.trim().toLowerCase();
+        const list = Array.from(actorMap.values())
+          .filter(a => {
+            if (q && !a.name.toLowerCase().includes(q)) return false;
+            if (state.actorRoleFilter === 'hypnotist' && a.hypnotistCount === 0) return false;
+            if (state.actorRoleFilter === 'subject' && a.subjectCount === 0) return false;
+            return true;
+          })
+          .sort((a, b) => b.films.length - a.films.length || a.name.localeCompare(b.name));
+
+        if (list.length === 0) {
+          els.actorsGrid.innerHTML = `
+            <div class="col-span-full text-center py-12 rounded-2xl bg-obsidian-surface/85 backdrop-blur-sm border border-obsidian-border text-sm text-slate-400">
+              No performers match your filter.
+            </div>
+          `;
+          return;
+        }
+
+        els.actorsGrid.innerHTML = list.map(a => `
+          <button
+            type="button"
+            data-directory-actor="${escapeHtml(a.name)}"
+            class="text-left group bg-obsidian-surface/85 backdrop-blur-sm border border-obsidian-border rounded-2xl p-4 hover:border-hypno-violet/70 hover:-translate-y-0.5 transition-all"
+          >
+            <div class="flex items-start justify-between gap-2 mb-2">
+              <h3 class="text-sm font-bold text-white group-hover:text-hypno-violetSoft transition-colors">${escapeHtml(a.name)}</h3>
+              <span class="px-2 py-0.5 rounded-md bg-obsidian-elevated border border-obsidian-border text-[11px] font-semibold text-slate-300 shrink-0">
+                ${a.films.length} ${a.films.length === 1 ? 'film' : 'films'}
+              </span>
+            </div>
+            <div class="flex flex-wrap gap-1.5 mb-2.5">
+              ${a.hypnotistCount > 0 ? `<span class="px-2 py-0.5 rounded-md bg-hypno-violet/15 border border-hypno-violet/35 text-[10px] font-semibold text-hypno-violetSoft">Hypnotist (${a.hypnotistCount})</span>` : ''}
+              ${a.subjectCount > 0 ? `<span class="px-2 py-0.5 rounded-md bg-hypno-amber/15 border border-hypno-amber/35 text-[10px] font-semibold text-hypno-amberSoft">Subject (${a.subjectCount})</span>` : ''}
+            </div>
+            <p class="text-xs text-slate-400 truncate">
+              ${escapeHtml(a.films.map(f => `${f.title} (${f.release_year})`).join(', '))}
+            </p>
+          </button>
+        `).join('');
+      }
+
+      /* =====================================================================
+         8. MOVIE DETAIL MODAL & EDIT / DELETE
+         ===================================================================== */
+      function openEditMovieModal(movieId) {
+        const movie = movies.find(m => m.id === Number(movieId));
+        if (!movie) return;
+
+        editingMovieId = movie.id;
+        els.submitModalTitle.textContent = `Edit Film: ${movie.title}`;
+        els.submitModalSubtitle.textContent = 'Update any metadata, poster URL, streaming platforms, or trope tags.';
+        els.submitFilmBtn.textContent = 'Save Changes';
+
+        document.getElementById('fTitle').value = movie.title || '';
+        document.getElementById('fPosterUrl').value = movie.poster_url || '';
+        document.getElementById('fAltTitles').value = movie.alt_titles || '';
+        document.getElementById('fYear').value = movie.release_year || '';
+        document.getElementById('fImdbId').value = movie.imdb_id || '';
+        document.getElementById('fTmdbId').value = movie.tmdb_id || '';
+        document.getElementById('fWatchLink').value = movie.watch_links || '';
+        document.getElementById('fStreaming').value = (movie.streaming_platforms || []).join('; ');
+        document.getElementById('fTier').value = movie.film_tier || 'Mainstream Classic';
+        document.getElementById('fWeight').value = movie.hypnosis_weight || 'Central Plot';
+        document.getElementById('fRealism').value = String(movie.realism_score || 1);
+        document.getElementById('fGenres').value = (movie.genres || []).join('; ');
+        document.getElementById('fAdultFlag').checked = Boolean(movie.adult_flag);
+        document.getElementById('fSummary').value = movie.hypnosis_summary || '';
+        document.getElementById('fHypChar').value = (movie.hypnotist_character || []).join('; ');
+        document.getElementById('fHypActor').value = (movie.hypnotist_actor || []).join('; ');
+        document.getElementById('fHypRole').value = (movie.hypnotist_role || []).join('; ');
+        document.getElementById('fSubChar').value = (movie.subject_character || []).join('; ');
+        document.getElementById('fSubActor').value = (movie.subject_actor || []).join('; ');
+        document.getElementById('fInduction').value = (movie.induction_method || []).join('; ');
+        document.getElementById('fPurpose').value = (movie.purpose_effect || []).join('; ');
+        document.getElementById('fTropes').value = (movie.trope_markers || []).join('; ');
+
+        closeModal(els.detailModal);
+        els.submitModal.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+      }
+
+      function deleteMovie(movieId) {
+        const id = Number(movieId);
+        const movie = movies.find(m => m.id === id);
+        if (!movie) return;
+
+        movies = movies.filter(m => m.id !== id);
+        watchlist.delete(id);
+        saveMovies();
+        saveWatchlist();
+        closeModal(els.detailModal);
+        renderSidebarOptions();
+        renderGrid();
+        if (state.activeView === 'actors') renderActorsDirectory();
+        showToast(`Deleted "${movie.title}" from catalog.`, 'info');
+      }
+
+      function getRelatedMovies(movie) {
+        const pool = movies.filter(m => m.id !== movie.id && (state.includeAdult || !m.adult_flag));
+        return pool
+          .map(candidate => {
+            let score = 0;
+            if (candidate.film_tier === movie.film_tier) score += 2;
+            candidate.purpose_effect.forEach(p => { if (movie.purpose_effect.includes(p)) score += 3; });
+            candidate.induction_method.forEach(i => { if (movie.induction_method.includes(i)) score += 2; });
+            candidate.hypnotist_role.forEach(r => { if (movie.hypnotist_role.includes(r)) score += 1; });
+            return { candidate, score };
+          })
+          .sort((a, b) => b.score - a.score)
+          .slice(0, 4)
+          .map(x => x.candidate);
+      }
+
+      function openMovieModal(movieId) {
+        const movie = movies.find(m => m.id === Number(movieId));
+        if (!movie) return;
+
+        const imdbUrl = movie.imdb_id ? `https://www.imdb.com/title/${movie.imdb_id}/` : '';
+        const justWatchUrl = `https://www.justwatch.com/us/search?q=${encodeURIComponent(movie.title)}`;
+        const platforms = movie.streaming_platforms || [];
+        const isSaved = watchlist.has(movie.id);
+        const related = getRelatedMovies(movie);
+
+        const renderActorButtons = (actors) => {
+          if (!actors || actors.length === 0) return '<span class="text-slate-500 text-xs">Unknown</span>';
+          return actors.map(actor => `
+            <button
+              type="button"
+              data-modal-actor="${escapeHtml(actor)}"
+              class="inline-flex items-center px-2.5 py-1 rounded-lg bg-obsidian-elevated border border-obsidian-border text-xs font-semibold text-white hover:border-hypno-violet hover:text-hypno-violetSoft transition-colors"
+            >
+              ${escapeHtml(actor)}
+            </button>
+          `).join('');
+        };
+
+        const renderTagButtons = (tags, filterKey) => {
+          if (!tags || tags.length === 0) return '<span class="text-slate-500 text-xs">None listed</span>';
+          return tags.map(tag => `
+            <button
+              type="button"
+              data-modal-tag-key="${filterKey}"
+              data-modal-tag-val="${escapeHtml(tag)}"
+              class="inline-flex items-center px-2.5 py-1 rounded-full bg-obsidian-bg border border-obsidian-border text-xs font-medium text-slate-200 hover:border-hypno-violet hover:text-hypno-violetSoft transition-colors"
+            >
+              ${escapeHtml(tag)}
+            </button>
+          `).join('');
+        };
+
+        const realismBars = Array.from({ length: 5 }, (_, i) => {
+          const filled = i < movie.realism_score;
+          return `<span class="h-2 flex-1 rounded-full ${filled ? 'bg-hypno-amber' : 'bg-obsidian-border'}"></span>`;
+        }).join('');
+
+        els.detailModalContent.innerHTML = `
+          <!-- Breadcrumb & Close Header -->
+          <div class="flex items-center justify-between px-6 py-3.5 bg-obsidian-bg/80 border-b border-obsidian-border text-xs">
+            <div class="flex items-center gap-1.5 text-slate-400 truncate">
+              <button type="button" data-modal-breadcrumb="home" class="hover:text-white transition-colors">Home</button>
+              <span>/</span>
+              <button type="button" data-modal-tag-key="decades" data-modal-tag-val="${escapeHtml(movie.decade)}" class="hover:text-white transition-colors">${escapeHtml(movie.decade)}</button>
+              <span>/</span>
+              <button type="button" data-modal-tag-key="tiers" data-modal-tag-val="${escapeHtml(movie.film_tier)}" class="hover:text-white transition-colors">${escapeHtml(movie.film_tier)}</button>
+              <span>/</span>
+              <span class="text-white font-semibold truncate">${escapeHtml(movie.title)}</span>
+            </div>
+            <button type="button" data-close-detail class="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-obsidian-elevated transition-colors text-xl leading-none ml-3" aria-label="Close movie details">
+              &times;
+            </button>
+          </div>
+
+          <div class="p-6 space-y-6">
+            <!-- Hero Two-Column Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+              <!-- Left Column: Poster + Watch + Controls -->
+              <div class="md:col-span-4 space-y-3">
+                ${renderPosterMarkup(movie, 'modal')}
+
+                <!-- Where to Watch Box -->
+                <div class="p-3.5 rounded-xl bg-obsidian-bg/70 border border-obsidian-border space-y-2.5">
+                  <div class="text-[11px] font-bold uppercase tracking-wider text-hypno-amberSoft">Where to Watch</div>
+                  ${platforms.length > 0 ? `
+                    <div class="flex flex-wrap gap-1.5">
+                      ${platforms.map(p => `
+                        <a
+                          href="${getPlatformSearchUrl(p, movie.title)}"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg border text-xs font-semibold hover:brightness-125 transition-all ${getPlatformStyle(p)}"
+                        >
+                          <span>${escapeHtml(p)}</span>
+                          <span class="text-[10px] opacity-75">&#8599;</span>
+                        </a>
+                      `).join('')}
+                    </div>
+                  ` : '<p class="text-xs text-slate-400">No streaming platforms logged yet.</p>'}
+
+                  <div class="flex flex-col gap-1.5 pt-1">
+                    ${movie.watch_links ? `
+                      <a href="${escapeHtml(movie.watch_links)}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-hypno-violet hover:bg-violet-500 text-white text-xs font-semibold transition-colors">
+                        <span>Direct Watch Link &#8599;</span>
+                      </a>
+                    ` : ''}
+                    <a href="${justWatchUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border text-slate-200 hover:border-hypno-amber/60 hover:text-hypno-amberSoft text-xs font-semibold transition-colors">
+                      <span>Check Live Streaming (JustWatch) &#8599;</span>
+                    </a>
+                  </div>
+                </div>
+
+                ${imdbUrl ? `
+                  <a href="${imdbUrl}" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border text-slate-200 font-semibold text-xs hover:border-hypno-violet/70 hover:text-white transition-colors">
+                    <span>View on IMDb</span>
+                    <span class="text-[10px] text-slate-400">(${escapeHtml(movie.imdb_id)})</span>
+                  </a>
+                ` : ''}
+
+                <!-- Watchlist & Catalog Management Controls -->
+                <div class="grid grid-cols-2 gap-2 pt-1">
+                  <button
+                    type="button"
+                    data-modal-watchlist="${movie.id}"
+                    class="col-span-2 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-semibold transition-colors ${isSaved ? 'bg-hypno-amber/15 border-hypno-amber/50 text-hypno-amberSoft hover:bg-hypno-amber/25' : 'bg-obsidian-elevated border-obsidian-border text-slate-200 hover:border-hypno-amber/60 hover:text-hypno-amberSoft'}"
+                  >
+                    <span>${isSaved ? '&#9733; In My Watchlist' : '&#9734; Add to Watchlist'}</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-modal-edit="${movie.id}"
+                    class="inline-flex items-center justify-center gap-1 px-3 py-1.5 rounded-xl bg-obsidian-elevated border border-obsidian-border text-xs font-medium text-slate-300 hover:border-hypno-violet hover:text-white transition-colors"
+                  >
+                    <span>Edit Film</span>
+                  </button>
+                  <button
+                    type="button"
+                    data-modal-delete="${movie.id}"
+                    data-confirm-step="0"
+                    class="inline-flex items-center justify-center gap-1 px-3 py-1.5 rounded-xl bg-obsidian-elevated border border-obsidian-border text-xs font-medium text-rose-300 hover:border-rose-500/70 hover:bg-rose-500/10 transition-colors"
+                  >
+                    <span>Delete</span>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Right Column: Metadata, Snapshot, Hypnotist vs Subject, Tropes -->
+              <div class="md:col-span-8 space-y-5">
+                <div>
+                  <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                    ${escapeHtml(movie.title)} <span class="text-slate-400 font-semibold">(${movie.release_year})</span>
+                  </h2>
+                  ${movie.alt_titles ? `<p class="text-xs text-slate-400 mt-1">Also known as: <span class="text-slate-300 italic">${escapeHtml(movie.alt_titles)}</span></p>` : ''}
+                  <div class="flex flex-wrap items-center gap-1.5 mt-3">
+                    ${movie.genres.map(g => `
+                      <button type="button" data-modal-tag-key="genres" data-modal-tag-val="${escapeHtml(g)}" class="px-2.5 py-0.5 rounded-md bg-obsidian-elevated border border-obsidian-border text-xs font-medium text-slate-200 hover:border-hypno-violet transition-colors">
+                        ${escapeHtml(g)}
+                      </button>
+                    `).join('')}
+                  </div>
+                </div>
+
+                <!-- Hypnosis Snapshot Box -->
+                <div class="p-4 rounded-2xl bg-gradient-to-br from-hypno-violet/10 to-obsidian-bg border border-hypno-violet/35 space-y-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-hypno-violetSoft">Hypnosis Snapshot</span>
+                    <span class="px-2.5 py-0.5 rounded-full bg-hypno-amber/15 border border-hypno-amber/35 text-[11px] font-bold text-hypno-amberSoft">
+                      ${escapeHtml(movie.hypnosis_weight)}
+                    </span>
+                  </div>
+                  <p class="text-sm text-slate-200 leading-relaxed">
+                    ${escapeHtml(movie.hypnosis_summary)}
+                  </p>
+                  <div class="pt-1">
+                    <div class="flex items-center justify-between text-[11px] text-slate-400 mb-1.5">
+                      <span>Realism Meter</span>
+                      <span class="font-bold text-hypno-amberSoft">${movie.realism_score} / 5</span>
+                    </div>
+                    <div class="flex items-center gap-1.5">${realismBars}</div>
+                  </div>
+                </div>
+
+                <!-- Hypnotist vs Subject Split Module -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                  <div class="p-4 rounded-xl bg-obsidian-bg/70 border border-obsidian-border space-y-2">
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-hypno-violetSoft">The Hypnotist</div>
+                    <div class="text-sm font-bold text-white">${escapeHtml(movie.hypnotist_character.join(', ') || 'Uncredited')}</div>
+                    <div class="flex flex-wrap gap-1.5 pt-0.5">${renderActorButtons(movie.hypnotist_actor)}</div>
+                    <div class="flex flex-wrap gap-1 pt-1">
+                      ${movie.hypnotist_role.map(r => `
+                        <button type="button" data-modal-tag-key="role" data-modal-tag-val="${escapeHtml(r)}" class="px-2 py-0.5 rounded bg-hypno-violet/15 text-[10px] font-semibold text-hypno-violetSoft hover:bg-hypno-violet/25 transition-colors">
+                          ${escapeHtml(r)}
+                        </button>
+                      `).join('')}
+                    </div>
+                  </div>
+
+                  <div class="p-4 rounded-xl bg-obsidian-bg/70 border border-obsidian-border space-y-2">
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-hypno-amberSoft">The Subject</div>
+                    <div class="text-sm font-bold text-white">${escapeHtml(movie.subject_character.join(', ') || 'Uncredited')}</div>
+                    <div class="flex flex-wrap gap-1.5 pt-0.5">${renderActorButtons(movie.subject_actor)}</div>
+                  </div>
+                </div>
+
+                <!-- Trope & Technique Breakdown -->
+                <div class="p-4 rounded-xl bg-obsidian-bg/50 border border-obsidian-border space-y-3">
+                  <div>
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Induction Method</div>
+                    <div class="flex flex-wrap gap-1.5">${renderTagButtons(movie.induction_method, 'induction')}</div>
+                  </div>
+                  <div>
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Purpose &amp; Effect</div>
+                    <div class="flex flex-wrap gap-1.5">${renderTagButtons(movie.purpose_effect, 'purpose')}</div>
+                  </div>
+                  <div>
+                    <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-1.5">Trope Markers</div>
+                    <div class="flex flex-wrap gap-1.5">
+                      ${(movie.trope_markers || []).map(t => `
+                        <button type="button" data-modal-search="${escapeHtml(t)}" class="inline-flex items-center px-2.5 py-1 rounded-full bg-obsidian-bg border border-obsidian-border text-xs font-medium text-slate-200 hover:border-hypno-amber hover:text-hypno-amberSoft transition-colors">
+                          ${escapeHtml(t)}
+                        </button>
+                      `).join('')}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Related Films Strip -->
+            ${related.length > 0 ? `
+              <div class="pt-5 border-t border-obsidian-border">
+                <h3 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Related Hypnosis Films</h3>
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                  ${related.map(rel => `
+                    <button
+                      type="button"
+                      data-related-movie-id="${rel.id}"
+                      class="text-left p-3 rounded-xl bg-obsidian-bg/70 border border-obsidian-border hover:border-hypno-violet/70 transition-all group"
+                    >
+                      <div class="text-xs font-bold text-white group-hover:text-hypno-violetSoft truncate">${escapeHtml(rel.title)}</div>
+                      <div class="text-[11px] text-slate-400 mt-0.5">${rel.release_year} &bull; ${escapeHtml(rel.film_tier)}</div>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+            ` : ''}
+          </div>
+        `;
+
+        els.detailModal.classList.remove('hidden');
+        document.body.classList.add('overflow-hidden');
+      }
+
+      /* =====================================================================
+         9. TMDB AUTO-FETCH POSTERS & CSV RFC-4180 EXPORT / IMPORT
+         ===================================================================== */
+      async function fetchMissingPosters() {
+        const apiKey = els.tmdbApiKeyInput.value.trim();
+        if (!apiKey) {
+          showToast('Please paste your free TMDB API Key first.', 'error');
+          els.tmdbApiKeyInput.focus();
+          return;
+        }
+
+        try {
+          localStorage.setItem(TMDB_KEY_STORAGE, apiKey);
+        } catch (err) {
+          console.warn('Could not save TMDB key:', err);
+        }
+
+        const targets = movies.filter(m => !m.poster_url);
+        if (targets.length === 0) {
+          showToast('All movies in your catalog already have posters!', 'info');
+          return;
+        }
+
+        els.fetchPostersBtn.disabled = true;
+        els.fetchPostersBtn.textContent = 'Fetching...';
+        els.fetchPostersStatus.classList.remove('hidden');
+
+        let foundCount = 0;
+        let authError = false;
+
+        for (let i = 0; i < targets.length; i++) {
+          const m = targets[i];
+          els.fetchPostersStatus.textContent = `Checking ${i + 1} of ${targets.length}: ${m.title}...`;
+
+          try {
+            let match = null;
+
+            // 1. Try exact IMDb ID match first
+            if (m.imdb_id) {
+              const findRes = await fetch(
+                `https://api.themoviedb.org/3/find/${encodeURIComponent(m.imdb_id)}?external_source=imdb_id&api_key=${encodeURIComponent(apiKey)}`
+              );
+              if (findRes.status === 401) {
+                authError = true;
+                break;
+              }
+              if (findRes.ok) {
+                const data = await findRes.json();
+                match = (data.movie_results || []).find(r => r.poster_path) || null;
+              }
+            }
+
+            // 2. Fallback to Title + Year search
+            if (!match) {
+              const searchRes = await fetch(
+                `https://api.themoviedb.org/3/search/movie?query=${encodeURIComponent(m.title)}&year=${encodeURIComponent(m.release_year)}&include_adult=${m.adult_flag ? 'true' : 'false'}&api_key=${encodeURIComponent(apiKey)}`
+              );
+              if (searchRes.status === 401) {
+                authError = true;
+                break;
+              }
+              if (searchRes.ok) {
+                const data = await searchRes.json();
+                match = (data.results || []).find(r => r.poster_path) || null;
+              }
+            }
+
+            if (match && match.poster_path) {
+              m.poster_url = `https://image.tmdb.org/t/p/w500${match.poster_path}`;
+              if (!m.tmdb_id && match.id) m.tmdb_id = String(match.id);
+              foundCount++;
+            }
+          } catch (err) {
+            console.warn(`Failed to fetch poster for ${m.title}:`, err);
+          }
+        }
+
+        els.fetchPostersBtn.disabled = false;
+        els.fetchPostersBtn.textContent = 'Fetch Missing Posters';
+
+        if (authError) {
+          els.fetchPostersStatus.textContent = 'Invalid TMDB API key. Please double-check your v3 API Key.';
+          showToast('Invalid TMDB API Key.', 'error');
+          return;
+        }
+
+        saveMovies();
+        renderGrid();
+        els.fetchPostersStatus.textContent = `Done! Loaded ${foundCount} of ${targets.length} missing posters.`;
+        showToast(`Loaded ${foundCount} movie poster(s) from TMDB!`);
+      }
+
+      function csvEscape(val) {
+        const s = String(val ?? '');
+        if (/[",\r\n]/.test(s)) return `"${s.replace(/"/g, '""')}"`;
+        return s;
+      }
+
+      function exportCatalogToCsv() {
+        const rows = [CSV_HEADERS.join(',')];
+        movies.forEach(m => {
+          const line = [
+            m.title,
+            m.alt_titles,
+            m.release_year,
+            m.decade,
+            m.imdb_id,
+            m.tmdb_id,
+            (m.genres || []).join(';'),
+            m.adult_flag ? 'true' : 'false',
+            m.hypnosis_weight,
+            m.hypnosis_summary,
+            (m.hypnotist_character || []).join(';'),
+            (m.hypnotist_actor || []).join(';'),
+            (m.subject_character || []).join(';'),
+            (m.subject_actor || []).join(';'),
+            (m.hypnotist_role || []).join(';'),
+            m.realism_score,
+            m.film_tier,
+            (m.induction_method || []).join(';'),
+            (m.purpose_effect || []).join(';'),
+            (m.trope_markers || []).join(';'),
+            m.watch_links,
+            (m.streaming_platforms || []).join(';'),
+            m.poster_url || ''
+          ].map(csvEscape).join(',');
+          rows.push(line);
+        });
+
+        const blob = new Blob([rows.join('\n')], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'hypnoflicks_movies.csv';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+        showToast(`Exported ${movies.length} movies to hypnoflicks_movies.csv!`);
+      }
+
+      function parseCsvText(text) {
+        const rows = [];
+        let row = [];
+        let field = '';
+        let inQuotes = false;
+
+        for (let i = 0; i < text.length; i++) {
+          const ch = text[i];
+          const next = text[i + 1];
+
+          if (inQuotes) {
+            if (ch === '"' && next === '"') {
+              field += '"';
+              i++;
+            } else if (ch === '"') {
+              inQuotes = false;
+            } else {
+              field += ch;
+            }
+          } else {
+            if (ch === '"') {
+              inQuotes = true;
+            } else if (ch === ',') {
+              row.push(field);
+              field = '';
+            } else if (ch === '\r' && next === '\n') {
+              row.push(field);
+              rows.push(row);
+              row = [];
+              field = '';
+              i++;
+            } else if (ch === '\n' || ch === '\r') {
+              row.push(field);
+              rows.push(row);
+              row = [];
+              field = '';
+            } else {
+              field += ch;
+            }
+          }
+        }
+        if (field.length > 0 || row.length > 0) {
+          row.push(field);
+          rows.push(row);
+        }
+        return rows.filter(r => r.some(cell => cell.trim() !== ''));
+      }
+
+      function handleCsvFile(file) {
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          try {
+            const parsedRows = parseCsvText(String(e.target.result || ''));
+            if (parsedRows.length < 2) {
+              showToast('CSV file appears empty or missing data rows.', 'error');
+              return;
+            }
+
+            const headers = parsedRows[0].map(h => h.trim().toLowerCase());
+            const idx = (name) => headers.indexOf(name);
+            const get = (r, name) => {
+              const i = idx(name);
+              return i >= 0 && i < r.length ? r[i].trim() : '';
+            };
+
+            const imported = [];
+            let runningId = nextMovieId();
+
+            for (let i = 1; i < parsedRows.length; i++) {
+              const r = parsedRows[i];
+              const title = get(r, 'title');
+              const year = parseInt(get(r, 'release_year'), 10);
+              if (!title || isNaN(year)) continue;
+
+              imported.push({
+                id: runningId++,
+                title,
+                alt_titles: get(r, 'alt_titles'),
+                release_year: year,
+                decade: get(r, 'decade') || computeDecade(year),
+                imdb_id: get(r, 'imdb_id'),
+                tmdb_id: get(r, 'tmdb_id'),
+                genres: splitTags(get(r, 'genres')),
+                adult_flag: get(r, 'adult_flag').toLowerCase() === 'true',
+                hypnosis_weight: get(r, 'hypnosis_weight') || 'Central Plot',
+                hypnosis_summary: get(r, 'hypnosis_summary'),
+                hypnotist_character: splitTags(get(r, 'hypnotist_character')),
+                hypnotist_actor: splitTags(get(r, 'hypnotist_actor')),
+                subject_character: splitTags(get(r, 'subject_character')),
+                subject_actor: splitTags(get(r, 'subject_actor')),
+                hypnotist_role: splitTags(get(r, 'hypnotist_role')),
+                realism_score: parseInt(get(r, 'realism_score'), 10) || 1,
+                film_tier: get(r, 'film_tier') || 'Mainstream Classic',
+                induction_method: splitTags(get(r, 'induction_method')),
+                purpose_effect: splitTags(get(r, 'purpose_effect')),
+                trope_markers: splitTags(get(r, 'trope_markers')),
+                watch_links: get(r, 'watch_links'),
+                streaming_platforms: splitTags(get(r, 'streaming_platforms')),
+                poster_url: get(r, 'poster_url')
+              });
+            }
+
+            if (imported.length === 0) {
+              showToast('No valid movie rows found in CSV.', 'error');
+              return;
+            }
+
+            const mode = document.querySelector('input[name="csvImportMode"]:checked')?.value || 'merge';
+            if (mode === 'replace') {
+              movies = imported.map((m, i) => ({ ...m, id: i + 1 }));
+            } else {
+              const existingKeys = new Set(movies.map(m => `${m.title.toLowerCase()}|${m.release_year}`));
+              const fresh = imported.filter(m => !existingKeys.has(`${m.title.toLowerCase()}|${m.release_year}`));
+              movies = movies.concat(fresh);
+            }
+
+            saveMovies();
+            closeModal(els.csvModal);
+            renderSidebarOptions();
+            renderGrid();
+            if (state.activeView === 'actors') renderActorsDirectory();
+            showToast(`Imported ${imported.length} film(s) (${mode} mode).`);
+          } catch (err) {
+            console.error('CSV import error:', err);
+            showToast('Failed to parse CSV file.', 'error');
+          }
+        };
+        reader.readAsText(file);
+      }
+
+      /* =====================================================================
+         10. EVENT BINDINGS
+         ===================================================================== */
+      function bindEvents() {
+        // View Switcher Navigation
+        document.querySelectorAll('.nav-view-btn').forEach(btn => {
+          btn.addEventListener('click', () => switchView(btn.dataset.navView));
+        });
+        els.backToCatalogFromWatchlist.addEventListener('click', () => switchView('catalog'));
+
+        // Actors Directory Filters & Click-through
+        els.actorSearchInput.addEventListener('input', (e) => {
+          state.actorSearch = e.target.value;
+          renderActorsDirectory();
+        });
+        els.actorRoleFilter.addEventListener('change', (e) => {
+          state.actorRoleFilter = e.target.value;
+          renderActorsDirectory();
+        });
+        els.actorsGrid.addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-directory-actor]');
+          if (!btn) return;
+          const actorName = btn.dataset.directoryActor;
+          switchView('catalog');
+          clearAllFilters();
+          state.search = actorName;
+          els.globalSearch.value = actorName;
+          els.clearSearchBtn.classList.remove('hidden');
+          state.activePreset = '';
+          renderPresets();
+          renderGrid();
+        });
+
+        // Resets
+        els.logoResetBtn.addEventListener('click', () => {
+          switchView('catalog');
+          clearAllFilters();
+        });
+        els.sidebarClearAll.addEventListener('click', () => clearAllFilters());
+        els.emptyResetBtn.addEventListener('click', () => {
+          if (state.activeView === 'watchlist') switchView('catalog');
+          clearAllFilters();
+        });
+
+        // Search
+        els.globalSearch.addEventListener('input', (e) => {
+          if (state.activeView === 'actors') switchView('catalog');
+          state.search = e.target.value;
+          state.activePreset = '';
+          els.clearSearchBtn.classList.toggle('hidden', !state.search);
+          renderPresets();
+          renderGrid();
+        });
+        els.clearSearchBtn.addEventListener('click', () => {
+          state.search = '';
+          els.globalSearch.value = '';
+          els.clearSearchBtn.classList.add('hidden');
+          renderGrid();
+        });
+
+        // Presets
+        els.presetPills.addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-preset]');
+          if (!btn) return;
+          applyPreset(btn.dataset.preset);
+        });
+
+        // Sort
+        els.sortSelect.addEventListener('change', (e) => {
+          state.sort = e.target.value;
+          renderGrid();
+        });
+
+        // Sidebar Checkboxes & Realism Slider
+        els.filterSidebar.addEventListener('change', (e) => {
+          const input = e.target;
+          if (input.dataset.filterKey) {
+            const set = state.filters[input.dataset.filterKey];
+            if (input.checked) set.add(input.value);
+            else set.delete(input.value);
+            state.activePreset = '';
+            renderPresets();
+            renderGrid();
+          }
+        });
+
+        els.filterRealism.addEventListener('input', (e) => {
+          state.filters.minRealism = parseInt(e.target.value, 10) || 1;
+          els.realismSliderVal.textContent = state.filters.minRealism === 1 ? 'Any (1+)' : `${state.filters.minRealism}+ / 5`;
+          state.activePreset = '';
+          renderPresets();
+          renderGrid();
+        });
+
+        // Advanced Filters Collapsible
+        els.toggleAdvancedBtn.addEventListener('click', () => {
+          const isHidden = els.advancedFiltersBody.classList.toggle('hidden');
+          els.toggleAdvancedBtn.setAttribute('aria-expanded', String(!isHidden));
+          els.advancedChevron.classList.toggle('rotate-180', !isHidden);
+        });
+
+        // Active Filter Chips Removal
+        els.activeFilterChips.addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-remove-chip-type]');
+          if (!btn) return;
+          const type = btn.dataset.removeChipType;
+          const val = btn.dataset.removeChipVal;
+
+          if (type === 'search') {
+            state.search = '';
+            els.globalSearch.value = '';
+            els.clearSearchBtn.classList.add('hidden');
+          } else if (type === 'minRealism') {
+            state.filters.minRealism = 1;
+          } else if (state.filters[type] instanceof Set) {
+            state.filters[type].delete(val);
+          }
+
+          state.activePreset = '';
+          renderPresets();
+          renderSidebarOptions();
+          renderGrid();
+        });
+
+        // Mobile Filter Drawer
+        const openMobileDrawer = () => {
+          els.filterSidebar.classList.remove('-translate-x-full');
+          els.mobileFilterBackdrop.classList.remove('hidden');
+          document.body.classList.add('overflow-hidden');
+        };
+        const closeMobileDrawer = () => {
+          els.filterSidebar.classList.add('-translate-x-full');
+          els.mobileFilterBackdrop.classList.add('hidden');
+          document.body.classList.remove('overflow-hidden');
+        };
+        els.mobileFilterOpenBtn.addEventListener('click', openMobileDrawer);
+        els.mobileFilterCloseBtn.addEventListener('click', closeMobileDrawer);
+        els.mobileFilterBackdrop.addEventListener('click', closeMobileDrawer);
+
+        // 18+ Adult Toggle & Age Modal
+        els.adultToggleBtn.addEventListener('click', () => {
+          if (state.includeAdult) {
+            state.includeAdult = false;
+            updateAdultToggleUI();
+            renderSidebarOptions();
+            renderGrid();
+            if (state.activeView === 'actors') renderActorsDirectory();
+          } else if (state.adultConfirmed) {
+            state.includeAdult = true;
+            updateAdultToggleUI();
+            renderSidebarOptions();
+            renderGrid();
+            if (state.activeView === 'actors') renderActorsDirectory();
+          } else {
+            els.ageModal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+          }
+        });
+
+        els.ageCancelBtn.addEventListener('click', () => closeModal(els.ageModal));
+        els.ageConfirmBtn.addEventListener('click', () => {
+          state.adultConfirmed = true;
+          state.includeAdult = true;
+          closeModal(els.ageModal);
+          updateAdultToggleUI();
+          renderSidebarOptions();
+          renderGrid();
+          if (state.activeView === 'actors') renderActorsDirectory();
+          showToast('18+ Adult entries enabled.', 'info');
+        });
+        els.ageModal.addEventListener('click', (e) => {
+          if (e.target === els.ageModal) closeModal(els.ageModal);
+        });
+
+        // Movie Card Open & Watchlist Quick Toggle
+        els.moviesGrid.addEventListener('click', (e) => {
+          const watchBtn = e.target.closest('[data-watchlist-toggle]');
+          if (watchBtn) {
+            e.stopPropagation();
+            toggleWatchlist(watchBtn.dataset.watchlistToggle);
+            return;
+          }
+          const card = e.target.closest('[data-movie-id]');
+          if (card) openMovieModal(card.dataset.movieId);
+        });
+        els.moviesGrid.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            const card = e.target.closest('[data-movie-id]');
+            if (card) {
+              e.preventDefault();
+              openMovieModal(card.dataset.movieId);
+            }
+          }
+        });
+
+        // Detail Modal Interactions
+        els.detailModal.addEventListener('click', (e) => {
+          if (e.target === els.detailModal || e.target.closest('[data-close-detail]')) {
+            closeModal(els.detailModal);
+            return;
+          }
+
+          if (e.target.closest('[data-modal-breadcrumb="home"]')) {
+            closeModal(els.detailModal);
+            switchView('catalog');
+            clearAllFilters();
+            return;
+          }
+
+          const actorBtn = e.target.closest('[data-modal-actor]');
+          if (actorBtn) {
+            const actor = actorBtn.dataset.modalActor;
+            closeModal(els.detailModal);
+            switchView('catalog');
+            clearAllFilters();
+            state.search = actor;
+            els.globalSearch.value = actor;
+            els.clearSearchBtn.classList.remove('hidden');
+            state.activePreset = '';
+            renderPresets();
+            renderGrid();
+            return;
+          }
+
+          const searchBtn = e.target.closest('[data-modal-search]');
+          if (searchBtn) {
+            const q = searchBtn.dataset.modalSearch;
+            closeModal(els.detailModal);
+            switchView('catalog');
+            clearAllFilters();
+            state.search = q;
+            els.globalSearch.value = q;
+            els.clearSearchBtn.classList.remove('hidden');
+            state.activePreset = '';
+            renderPresets();
+            renderGrid();
+            return;
+          }
+
+          const tagBtn = e.target.closest('[data-modal-tag-key]');
+          if (tagBtn) {
+            const key = tagBtn.dataset.modalTagKey;
+            const val = tagBtn.dataset.modalTagVal;
+            closeModal(els.detailModal);
+            switchView('catalog');
+            clearAllFilters(false);
+            state.activePreset = '';
+            if (state.filters[key] instanceof Set) state.filters[key].add(val);
+            renderPresets();
+            renderSidebarOptions();
+            renderGrid();
+            return;
+          }
+
+          const relBtn = e.target.closest('[data-related-movie-id]');
+          if (relBtn) {
+            openMovieModal(relBtn.dataset.relatedMovieId);
+            return;
+          }
+
+          const modalWatchBtn = e.target.closest('[data-modal-watchlist]');
+          if (modalWatchBtn) {
+            const id = Number(modalWatchBtn.dataset.modalWatchlist);
+            toggleWatchlist(id);
+            openMovieModal(id);
+            return;
+          }
+
+          const editBtn = e.target.closest('[data-modal-edit]');
+          if (editBtn) {
+            openEditMovieModal(editBtn.dataset.modalEdit);
+            return;
+          }
+
+          const deleteBtn = e.target.closest('[data-modal-delete]');
+          if (deleteBtn) {
+            if (deleteBtn.dataset.confirmStep === '0') {
+              deleteBtn.dataset.confirmStep = '1';
+              deleteBtn.textContent = 'Confirm Delete?';
+              deleteBtn.classList.add('bg-rose-600', 'text-white', 'border-rose-500');
+              deleteBtn.classList.remove('bg-obsidian-elevated', 'text-rose-300');
+            } else {
+              deleteMovie(deleteBtn.dataset.modalDelete);
+            }
+          }
+        });
+
+        // Submit / Edit Film Modal
+        els.openSubmitModalBtn.addEventListener('click', () => {
+          editingMovieId = null;
+          els.submitFilmForm.reset();
+          els.submitModalTitle.textContent = 'Submit a Film to HypnoFlicks';
+          els.submitModalSubtitle.textContent = 'Add a new hypnosis film to your live catalog (saved locally in your browser).';
+          els.submitFilmBtn.textContent = 'Add Film to Catalog';
+          els.submitModal.classList.remove('hidden');
+          document.body.classList.add('overflow-hidden');
+        });
+        els.closeSubmitModalBtn.addEventListener('click', () => closeModal(els.submitModal));
+        els.cancelSubmitBtn.addEventListener('click', () => closeModal(els.submitModal));
+        els.submitModal.addEventListener('click', (e) => {
+          if (e.target === els.submitModal) closeModal(els.submitModal);
+        });
+
+        document.getElementById('streamingQuickChips').addEventListener('click', (e) => {
+          const btn = e.target.closest('[data-quick-platform]');
+          if (!btn) return;
+          const platform = btn.dataset.quickPlatform;
+          const input = document.getElementById('fStreaming');
+          const current = splitTags(input.value);
+          if (!current.includes(platform)) {
+            current.push(platform);
+            input.value = current.join('; ');
+          }
+        });
+
+        els.submitFilmForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const title = document.getElementById('fTitle').value.trim();
+          const year = parseInt(document.getElementById('fYear').value, 10);
+          if (!title || isNaN(year)) {
+            showToast('Please enter a valid Title and Release Year.', 'error');
+            return;
+          }
+
+          const isAdult = document.getElementById('fAdultFlag').checked;
+          const filmData = {
+            id: editingMovieId !== null ? editingMovieId : nextMovieId(),
+            title,
+            poster_url: document.getElementById('fPosterUrl').value.trim(),
+            alt_titles: document.getElementById('fAltTitles').value.trim(),
+            release_year: year,
+            decade: computeDecade(year),
+            imdb_id: document.getElementById('fImdbId').value.trim(),
+            tmdb_id: document.getElementById('fTmdbId').value.trim(),
+            genres: splitTags(document.getElementById('fGenres').value),
+            adult_flag: isAdult,
+            hypnosis_weight: document.getElementById('fWeight').value,
+            hypnosis_summary: document.getElementById('fSummary').value.trim(),
+            hypnotist_character: splitTags(document.getElementById('fHypChar').value),
+            hypnotist_actor: splitTags(document.getElementById('fHypActor').value),
+            subject_character: splitTags(document.getElementById('fSubChar').value),
+            subject_actor: splitTags(document.getElementById('fSubActor').value),
+            hypnotist_role: splitTags(document.getElementById('fHypRole').value),
+            realism_score: parseInt(document.getElementById('fRealism').value, 10) || 1,
+            film_tier: document.getElementById('fTier').value,
+            induction_method: splitTags(document.getElementById('fInduction').value),
+            purpose_effect: splitTags(document.getElementById('fPurpose').value),
+            trope_markers: splitTags(document.getElementById('fTropes').value),
+            watch_links: document.getElementById('fWatchLink').value.trim(),
+            streaming_platforms: splitTags(document.getElementById('fStreaming').value)
+          };
+
+          if (filmData.genres.length === 0) filmData.genres = ['Uncategorized'];
+
+          if (editingMovieId !== null) {
+            const idx = movies.findIndex(m => m.id === editingMovieId);
+            if (idx !== -1) movies[idx] = filmData;
+            editingMovieId = null;
+            saveMovies();
+            els.submitFilmForm.reset();
+            closeModal(els.submitModal);
+            renderSidebarOptions();
+            renderGrid();
+            if (state.activeView === 'actors') renderActorsDirectory();
+            showToast(`Saved changes to "${title}" (${year}).`);
+          } else {
+            movies.push(filmData);
+            saveMovies();
+            els.submitFilmForm.reset();
+            closeModal(els.submitModal);
+            renderSidebarOptions();
+            renderGrid();
+            if (state.activeView === 'actors') renderActorsDirectory();
+
+            if (isAdult && !state.includeAdult) {
+              showToast(`Added "${title}" (${year}). Enable 18+ toggle to view adult entries.`, 'info');
+            } else {
+              showToast(`Added "${title}" (${year}) to HypnoFlicks!`);
+            }
+          }
+        });
+
+        // Tools / CSV & Posters Modal
+        els.openCsvModalBtn.addEventListener('click', () => {
+          els.csvExportCount.textContent = movies.length;
+          try {
+            const savedKey = localStorage.getItem(TMDB_KEY_STORAGE);
+            if (savedKey) els.tmdbApiKeyInput.value = savedKey;
+          } catch (_) {}
+          els.csvModal.classList.remove('hidden');
+          document.body.classList.add('overflow-hidden');
+        });
+        els.closeCsvModalBtn.addEventListener('click', () => closeModal(els.csvModal));
+        els.csvModal.addEventListener('click', (e) => {
+          if (e.target === els.csvModal) closeModal(els.csvModal);
+        });
+        els.fetchPostersBtn.addEventListener('click', fetchMissingPosters);
+        els.exportCsvBtn.addEventListener('click', exportCatalogToCsv);
+
+        els.csvDropZone.addEventListener('click', () => els.csvFileInput.click());
+        els.csvFileInput.addEventListener('change', (e) => {
+          handleCsvFile(e.target.files[0]);
+          e.target.value = '';
+        });
+        els.csvDropZone.addEventListener('dragover', (e) => {
+          e.preventDefault();
+          els.csvDropZone.classList.add('border-hypno-violet', 'bg-hypno-violet/10');
+        });
+        els.csvDropZone.addEventListener('dragleave', () => {
+          els.csvDropZone.classList.remove('border-hypno-violet', 'bg-hypno-violet/10');
+        });
+        els.csvDropZone.addEventListener('drop', (e) => {
+          e.preventDefault();
+          els.csvDropZone.classList.remove('border-hypno-violet', 'bg-hypno-violet/10');
+          if (e.dataTransfer.files.length > 0) handleCsvFile(e.dataTransfer.files[0]);
+        });
+
+        els.resetDefaultDataBtn.addEventListener('click', () => {
+          movies = cloneDefaultMovies();
+          saveMovies();
+          clearAllFilters();
+          closeModal(els.csvModal);
+          showToast('Restored the default 25-movie catalog.', 'info');
+        });
+
+        // Escape Key closes any open modal
+        document.addEventListener('keydown', (e) => {
+          if (e.key !== 'Escape') return;
+          [els.detailModal, els.submitModal, els.csvModal, els.ageModal].forEach(m => {
+            if (!m.classList.contains('hidden')) closeModal(m);
+          });
+        });
+      }
+
+      /* =====================================================================
+         11. INITIALIZATION
+         ===================================================================== */
+      function init() {
+        try {
+          loadMovies();
+          loadWatchlist();
+          saveMovies();
+          updateWatchlistBadges();
+          bindEvents();
+          updateAdultToggleUI();
+          renderPresets();
+          renderSidebarOptions();
+          renderGrid();
+        } catch (err) {
+          console.error('HypnoFlicks initialization error:', err);
+        }
+      }
+
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+</body>
+</html>
