@@ -4,11 +4,22 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>HypnoFlicks.com — Hypnosis in Film</title>
-  <meta name="description" content="HypnoFlicks.com is the dedicated searchable database of hypnosis in cinema — from 1915 silent classics and mainstream thrillers to 1950s–70s B-movies, grindhouse, and adult titles." />
+  <meta name="description" content="Explore hypnosis in cinema—from 1915 silents and thrillers to cult B-movies and adult titles. Filter by induction method, trope, actor, and streaming." />
+  <link rel="canonical" href="https://hypnoflicks.com/" />
+
+  <!-- Open Graph / Social Sharing -->
   <meta property="og:title" content="HypnoFlicks.com — Hypnosis in Film" />
-  <meta property="og:description" content="Explore hypnosis in cinema by induction method, trope, realism score, actor, and where to stream." />
+  <meta property="og:description" content="Explore hypnosis in cinema—from 1915 silents and thrillers to cult B-movies and adult titles. Filter by induction method, trope, actor, and streaming." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://hypnoflicks.com/" />
+  <meta property="og:image" content="https://image.tmdb.org/t/p/w500/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="HypnoFlicks.com — Hypnosis in Film" />
+  <meta name="twitter:description" content="Explore hypnosis in cinema—from 1915 silents and thrillers to cult B-movies and adult titles. Filter by induction method, trope, actor, and streaming." />
+  <meta name="twitter:image" content="https://image.tmdb.org/t/p/w500/myK9DeIsXWGKgUTZyGXg2IfFk0W.jpg" />
+
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2309090d'/%3E%3Cpath d='M32 32c0-2.5 2-4.5 4.5-4.5S41 29.5 41 32c0 5-4 9-9 9s-9-4-9-9c0-7.5 6-13.5 13.5-13.5S50 24.5 50 32c0 10-8 18-18 18s-18-8-18-18c0-12.5 10-22.5 22.5-22.5' fill='none' stroke='%238b5cf6' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E" />
 
   <!-- Google Fonts: Inter -->
@@ -91,42 +102,6 @@
     }
     :where(#moviesGrid) {
       min-height: 600px;
-    }
-    :where(.hidden) {
-      display: none;
-    }
-    :where(header) {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      min-height: 4rem;
-    }
-    :where(#presetHeroSection) {
-      min-height: 112px;
-    }
-    :where(#presetPills) {
-      min-height: 34px;
-    }
-    :where(#filterSidebar) {
-      position: fixed;
-      inset: 0 auto 0 0;
-      width: 20rem;
-      transform: translateX(-100%);
-    }
-    @media (min-width: 1024px) {
-      :where(#filterSidebar) {
-        position: sticky;
-        top: 5rem;
-        width: 18rem;
-        min-height: 680px;
-        transform: none;
-      }
-    }
-    :where(main) {
-      min-height: 100vh;
-    }
-    :where(#moviesGrid) {
-      min-height: 1200px;
     }
 
     @keyframes hypnoDrift {
@@ -334,9 +309,9 @@
   <section id="presetHeroSection" class="relative z-10 border-b border-obsidian-border/70 bg-obsidian-surface/45 backdrop-blur-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-3.5">
-        <p class="text-sm text-slate-300">
-          The dedicated index of <span class="text-white font-semibold">hypnosis in cinema</span> — silent classics, mainstream thrillers, 1950s–70s B-movies, grindhouse, and adult titles.
-        </p>
+        <h1 class="text-sm sm:text-base font-normal text-slate-300">
+          The dedicated index of <span class="text-white font-bold">hypnosis in cinema</span> — silent classics, mainstream thrillers, 1950s–70s B-movies, grindhouse, and adult titles.
+        </h1>
         <span class="text-xs text-slate-400 shrink-0">Filter by induction method, trope, actor, or streaming platform</span>
       </div>
       <div id="presetPills" class="flex flex-wrap items-center gap-2"></div>
@@ -351,10 +326,10 @@
       <!-- Watchlist Banner (Visible only in Watchlist view) -->
       <div id="watchlistBanner" class="hidden mb-5 p-4 rounded-2xl bg-obsidian-surface/85 backdrop-blur-md border border-hypno-amber/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div>
-          <h1 class="text-base font-bold text-white flex items-center gap-2">
+          <h2 class="text-base font-bold text-white flex items-center gap-2">
             <span class="text-hypno-amber">&#9733;</span>
             <span>My Hypnosis Watchlist</span>
-          </h1>
+          </h2>
           <p class="text-xs text-slate-400 mt-0.5">Films you have bookmarked to watch later (saved in your browser).</p>
         </div>
         <button id="backToCatalogFromWatchlist" type="button" class="px-3.5 py-2 rounded-xl bg-obsidian-elevated border border-obsidian-border text-xs font-semibold text-slate-200 hover:border-hypno-violet transition-colors shrink-0">
@@ -528,7 +503,7 @@
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-4 border-b border-obsidian-border">
         <div>
           <span class="text-[11px] font-bold uppercase tracking-widest text-hypno-violetSoft">Performer Index</span>
-          <h1 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mt-1">Actors, Hypnotists &amp; Subjects</h1>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white tracking-tight mt-1">Actors, Hypnotists &amp; Subjects</h2>
           <p class="text-sm text-slate-400 mt-1">Click any performer to view every hypnosis film in their catalog.</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
@@ -2599,7 +2574,7 @@
                   <button
                     type="button"
                     data-modal-watchlist="${movie.id}"
-                    class="col-span-2 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-semibold transition-colors ${isSaved ? 'bg-hypno-amber/15 border-hypno-amber/50 text-hypno-amberSoft hover:bg-hypno-amber/25' : 'bg-obsidian-elevated border-obsidian-border text-slate-200 hover:border-hypno-amber/60 hover:text-hypno-amberSoft'}"
+                    class="col-span-2 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl border text-xs font-semibold transition-colors ${isSaved ? 'bg-hypno-amber/15 border-hypno-amber/50 text-hypno-amberSoft hover:bg-hypno-amber/25' : 'bg-obsidian-elevated border border-obsidian-border text-slate-200 hover:border-hypno-amber/60 hover:text-hypno-amberSoft'}"
                   >
                     <span>${isSaved ? '&#9733; In My Watchlist' : '&#9734; Add to Watchlist'}</span>
                   </button>
