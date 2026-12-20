@@ -1,6 +1,50 @@
 <!DOCTYPE html>
 <html lang="en" class="dark">
 <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HypnoFlicks.com — Hypnosis in Film</title>
+  <meta name="description" content="HypnoFlicks.com is the dedicated searchable database of hypnosis in cinema — from 1915 silent classics and mainstream thrillers to 1950s–70s B-movies, grindhouse, and adult titles." />
+  <meta property="og:title" content="HypnoFlicks.com — Hypnosis in Film" />
+  <meta property="og:description" content="Explore hypnosis in cinema by induction method, trope, realism score, actor, and where to stream." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hypnoflicks.com/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2309090d'/%3E%3Cpath d='M32 32c0-2.5 2-4.5 4.5-4.5S41 29.5 41 32c0 5-4 9-9 9s-9-4-9-9c0-7.5 6-13.5 13.5-13.5S50 24.5 50 32c0 10-8 18-18 18s-18-8-18-18c0-12.5 10-22.5 22.5-22.5' fill='none' stroke='%238b5cf6' stroke-width='4.5' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN & Custom Obsidian/Violet/Amber Theme -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
+          },
+          colors: {
+            obsidian: {
+              bg: '#09090d',
+              surface: '#111118',
+              elevated: '#181824',
+              border: '#242436'
+            },
+            hypno: {
+              violet: '#8b5cf6',
+              violetSoft: '#a78bfa',
+              amber: '#f59e0b',
+              amberSoft: '#fbbf24'
+            }
+          }
+        }
+      }
+    };
+  </script>
+
   <!-- Subtle Dark Hypnotic Spiral Background Styling + CLS Layout Stability Rules -->
   <style>
     /* Zero-specificity layout reservations prevent layout shifts before Tailwind CDN injects styles */
@@ -9,6 +53,44 @@
       background-color: #09090d;
       color: #e2e8f0;
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    :where(.hidden) {
+      display: none;
+    }
+    :where(header) {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      min-height: 4rem;
+    }
+    :where(#presetHeroSection) {
+      min-height: 112px;
+    }
+    :where(#presetPills) {
+      min-height: 34px;
+    }
+    :where(#filterSidebar) {
+      position: fixed;
+      inset: 0 auto 0 0;
+      width: 20rem;
+    }
+    :where(#filterSidebar.-translate-x-full) {
+      transform: translateX(-100%);
+    }
+    @media (min-width: 1024px) {
+      :where(#filterSidebar) {
+        position: sticky;
+        top: 5rem;
+        width: 18rem;
+        min-height: 680px;
+        transform: none;
+      }
+    }
+    :where(main) {
+      min-height: 100vh;
+    }
+    :where(#moviesGrid) {
+      min-height: 600px;
     }
     :where(.hidden) {
       display: none;
