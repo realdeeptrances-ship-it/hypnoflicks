@@ -532,7 +532,7 @@
         <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
           <span class="font-bold text-white">HypnoFlicks<span class="text-hypno-violetSoft">.com</span></span>
           <span>&bull;</span>
-          <span id="footerCatalogStats">79 entries in local catalog</span>
+          <span id="footerCatalogStats">86 entries in local catalog</span>
           <span>&bull;</span>
           <a
             href="mailto:realdeeptrances@gmail.com"
@@ -807,7 +807,7 @@
         <div class="p-4 rounded-xl bg-obsidian-bg/70 border border-obsidian-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div>
             <h3 class="text-sm font-bold text-white">Export Current Catalog</h3>
-            <p class="text-xs text-slate-400 mt-0.5">Download all <span id="csvExportCount" class="text-white font-semibold">79</span> movies (including poster URLs) as <code class="text-hypno-violetSoft">hypnoflicks_movies.csv</code>.</p>
+            <p class="text-xs text-slate-400 mt-0.5">Download all <span id="csvExportCount" class="text-white font-semibold">86</span> movies (including poster URLs) as <code class="text-hypno-violetSoft">hypnoflicks_movies.csv</code>.</p>
           </div>
           <button id="exportCsvBtn" type="button" class="px-4 py-2 rounded-xl bg-hypno-violet hover:bg-violet-500 text-white text-xs font-semibold transition-colors shrink-0">
             Download CSV
@@ -843,7 +843,7 @@
         <!-- Reset Default Data Section -->
         <div class="pt-4 border-t border-obsidian-border flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div class="text-xs text-slate-400">
-            Want a fresh start? Restore the built-in 79-movie catalog.
+            Want a fresh start? Restore the built-in 86-movie catalog.
           </div>
           <button
             id="resetDefaultDataBtn"
@@ -891,7 +891,7 @@
     (() => {
       'use strict';
 
-      const STORAGE_KEY = 'hypnoflicks_movies_v13';
+      const STORAGE_KEY = 'hypnoflicks_movies_v14';
       const WATCHLIST_KEY = 'trancedb_watchlist_v1';
       const TMDB_KEY_STORAGE = 'hypnoflicks_tmdb_key';
 
@@ -922,7 +922,7 @@
       ];
 
       /* =====================================================================
-         1. BUILT-IN 79-MOVIE CATALOG
+         1. BUILT-IN 86-MOVIE CATALOG
          ===================================================================== */
       const DEFAULT_MOVIES = [
         {
@@ -2978,6 +2978,188 @@
           watch_links: '',
           streaming_platforms: ['Prime Video', 'Apple TV', 'Kanopy'],
           poster_url: 'https://image.tmdb.org/t/p/w500/s5f0FbVAABEnJYKaApWORTxhiFC.jpg'
+        },
+        {
+          id: 80,
+          title: 'Wanda, the Sadistic Hypnotist',
+          alt_titles: 'The Sadistic Hypnotist; Wanda the Hypnotist',
+          release_year: 1969,
+          decade: '1960s',
+          imdb_id: '',
+          tmdb_id: '',
+          genres: ['Horror', 'Adult', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'Directed by Greg Corarito, this late-1960s cult sexploitation-horror oddity follows Wanda, a domineering hypnotist who lures injured or stranded men into her house and places them under hypnotic control.',
+          hypnotist_character: ['Wanda'],
+          hypnotist_actor: ['Katharine Shubeck'],
+          subject_character: ['Sylvester', 'Greta'],
+          subject_actor: ['Richard Compton', 'Janine Sweet'],
+          hypnotist_role: ['Independent Hypnotist'],
+          realism_score: 1,
+          film_tier: 'Grindhouse/Exploitation',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin', 'Erotic / Seduction'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Specialty / Adult VOD'],
+          poster_url: ''
+        },
+        {
+          id: 81,
+          title: 'Two Female Spies with Flowered Panties',
+          alt_titles: 'Elles font tout',
+          release_year: 1978,
+          decade: '1970s',
+          imdb_id: '',
+          tmdb_id: '',
+          genres: ['Crime', 'Thriller', 'Adult', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Major Subplot',
+          hypnosis_summary: 'In this campy Euro-erotic spy thriller from cult director Jess Franco, two undercover dancers infiltrate a nightclub syndicate whose villainous leader uses a hypnotic opal ring to brainwash a captive woman.',
+          hypnotist_character: ['Syndicate Leader'],
+          hypnotist_actor: ['Olivier Mathot'],
+          subject_character: ['Captive Woman'],
+          subject_actor: ['Lina Romay', 'Nadine Pascal'],
+          hypnotist_role: ['Cult Leader'],
+          realism_score: 1,
+          film_tier: 'Grindhouse/Exploitation',
+          induction_method: ['Teacup / Everyday Object', 'Voice / Eye Contact'],
+          purpose_effect: ['Mind Control / Assassin', 'Erotic / Seduction'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Specialty / Adult VOD'],
+          poster_url: ''
+        },
+        {
+          id: 82,
+          title: "Doctor's Orders",
+          alt_titles: '',
+          release_year: 1984,
+          decade: '1980s',
+          imdb_id: '',
+          tmdb_id: '',
+          genres: ['Adult', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: "A Golden Age adult feature centering on a psychiatrist who uses clinical-style hypnosis sessions to lower his patients' inhibitions and explore their romantic fantasies.",
+          hypnotist_character: ['Dr. A. Long'],
+          hypnotist_actor: ['Sasha Gabor'],
+          subject_character: ['Patients'],
+          subject_actor: ['Kristara Barrington', 'Summer Rose'],
+          hypnotist_role: ['Psychiatrist/Doctor'],
+          realism_score: 1,
+          film_tier: 'Adult/Erotic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Erotic / Seduction', 'Therapeutic / Trauma'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Specialty / Adult VOD', 'AdultDVDEmpire'],
+          poster_url: ''
+        },
+        {
+          id: 83,
+          title: 'Sex Hypnosis',
+          alt_titles: '',
+          release_year: 1992,
+          decade: '1990s',
+          imdb_id: '',
+          tmdb_id: '',
+          genres: ['Adult', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A German adult feature built around a charismatic guru who uses a swinging pendulum and hypnotic conditioning to place his followers into compliant trances.',
+          hypnotist_character: ['The Guru'],
+          hypnotist_actor: ['Sean Michaels', 'Yves Baillat'],
+          subject_character: ['Followers'],
+          subject_actor: ['Marine Cartier', 'Charlene Roben', 'Dagmar Lost'],
+          hypnotist_role: ['Cult Leader'],
+          realism_score: 1,
+          film_tier: 'Adult/Erotic',
+          induction_method: ['Swinging Watch / Pendulum', 'Voice / Eye Contact'],
+          purpose_effect: ['Erotic / Seduction'],
+          trope_markers: ['Blank Stare / Zombie Walk'],
+          watch_links: '',
+          streaming_platforms: ['Specialty / Adult VOD'],
+          poster_url: ''
+        },
+        {
+          id: 84,
+          title: "À l'aventure",
+          alt_titles: '',
+          release_year: 2008,
+          decade: '2000s',
+          imdb_id: 'tt1235552',
+          tmdb_id: '64124',
+          genres: ['Drama', 'Adult', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'Written and directed by Jean-Claude Brisseau, this French erotic drama follows a bored young woman who meets a psychiatry student; he uses hypnosis to help her shed her inhibitions and even regresses another woman to a 15th-century past life as a Flemish nun.',
+          hypnotist_character: ['Greg'],
+          hypnotist_actor: ['Arnaud Binard'],
+          subject_character: ['Sandrine', 'Mina'],
+          subject_actor: ['Carole Brana', 'Nadia Chibani'],
+          hypnotist_role: ['Psychiatrist/Doctor'],
+          realism_score: 2,
+          film_tier: 'Adult/Erotic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Past-Life Regression', 'Erotic / Seduction'],
+          trope_markers: ['Clinical Regression'],
+          watch_links: '',
+          streaming_platforms: ['Prime Video', 'Specialty / Adult VOD'],
+          poster_url: ''
+        },
+        {
+          id: 85,
+          title: 'Love in the Cards',
+          alt_titles: '',
+          release_year: 2012,
+          decade: '2010s',
+          imdb_id: '',
+          tmdb_id: '',
+          genres: ['Comedy', 'Adult', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A once-famous hypnotist and psychic who lost his abilities inherits a mystical amulet from a clairvoyant relative, using its hypnotic influence to charm wealthy housewives around his neighborhood.',
+          hypnotist_character: ['The Hypnotist'],
+          hypnotist_actor: ['Michael Gaglio'],
+          subject_character: ['Neighborhood Housewives'],
+          subject_actor: ['Diana Terranova', 'Ted Newsom'],
+          hypnotist_role: ['Stage Magician'],
+          realism_score: 1,
+          film_tier: 'Adult/Erotic',
+          induction_method: ['Teacup / Everyday Object', 'Voice / Eye Contact'],
+          purpose_effect: ['Erotic / Seduction', 'Stage Comedy / Embarrassment'],
+          trope_markers: ['Post-Hypnotic Trigger Word'],
+          watch_links: '',
+          streaming_platforms: ['Tubi', 'Prime Video'],
+          poster_url: ''
+        },
+        {
+          id: 86,
+          title: 'Hypnosis',
+          alt_titles: '',
+          release_year: 2013,
+          decade: '2010s',
+          imdb_id: '',
+          tmdb_id: '',
+          genres: ['Adult', 'Erotic'],
+          adult_flag: true,
+          hypnosis_weight: 'Central Plot',
+          hypnosis_summary: 'A modern adult feature built around hypnotic suggestion and trance-based seduction, with the tagline "She can talk you into anything."',
+          hypnotist_character: ['Uncredited'],
+          hypnotist_actor: ['London Keyes', 'Nikki Seven'],
+          subject_character: ['Uncredited'],
+          subject_actor: ['Selena Santana', 'Tara Lynn Foxx', 'James Deen', 'Mick Blue'],
+          hypnotist_role: ['Stage Magician'],
+          realism_score: 1,
+          film_tier: 'Adult/Erotic',
+          induction_method: ['Voice / Eye Contact'],
+          purpose_effect: ['Erotic / Seduction'],
+          trope_markers: ['Post-Hypnotic Trigger Word'],
+          watch_links: '',
+          streaming_platforms: ['AdultDVDEmpire', 'Specialty / Adult VOD'],
+          poster_url: ''
         }
       ];
 
@@ -4778,7 +4960,7 @@
           saveMovies();
           clearAllFilters();
           closeModal(els.csvModal);
-          showToast('Restored the built-in 79-movie catalog.', 'info');
+          showToast('Restored the built-in 86-movie catalog.', 'info');
         });
 
         // Escape Key closes any open modal
