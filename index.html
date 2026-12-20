@@ -1,51 +1,52 @@
 <!DOCTYPE html>
 <html lang="en" class="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HypnoFlicks.com — Hypnosis in Film</title>
-  <meta name="description" content="HypnoFlicks.com is the dedicated cinema database cataloging hypnosis in movies — spanning silent classics, mainstream thrillers, 1950s–70s B-movies, grindhouse, and adult films." />
-  <meta property="og:title" content="HypnoFlicks.com — Hypnosis in Film" />
-  <meta property="og:description" content="Explore hypnosis in cinema by induction method, trope, hypnotist, subject, and streaming availability." />
-  <meta property="og:type" content="website" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238b5cf6' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M12 12c0-1.1.9-2 2-2s2 .9 2 2c0 2.2-1.8 4-4 4s-4-1.8-4-4c0-3.3 2.7-6 6-6s6 2.7 6 6c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-5.5 4.5-10 10-10'/%3E%3C/svg%3E" />
-
-  <!-- Google Fonts: Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif']
-          },
-          colors: {
-            obsidian: {
-              bg: '#09090d',
-              surface: '#111118',
-              elevated: '#181824',
-              border: '#262638'
-            },
-            hypno: {
-              violet: '#8b5cf6',
-              violetSoft: '#a78bfa',
-              amber: '#f59e0b',
-              amberSoft: '#fbbf24'
-            }
-          }
-        }
-      }
-    };
-  </script>
-
-  <!-- Subtle Dark Hypnotic Spiral Background Styling -->
+  <!-- Subtle Dark Hypnotic Spiral Background Styling + CLS Layout Stability Rules -->
   <style>
+    /* Zero-specificity layout reservations prevent layout shifts before Tailwind CDN injects styles */
+    :where(body) {
+      margin: 0;
+      background-color: #09090d;
+      color: #e2e8f0;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+    :where(.hidden) {
+      display: none;
+    }
+    :where(header) {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      min-height: 4rem;
+    }
+    :where(#presetHeroSection) {
+      min-height: 112px;
+    }
+    :where(#presetPills) {
+      min-height: 34px;
+    }
+    :where(#filterSidebar) {
+      position: fixed;
+      inset: 0 auto 0 0;
+      width: 20rem;
+      transform: translateX(-100%);
+    }
+    @media (min-width: 1024px) {
+      :where(#filterSidebar) {
+        position: sticky;
+        top: 5rem;
+        width: 18rem;
+        min-height: 680px;
+        transform: none;
+      }
+    }
+    :where(main) {
+      min-height: 100vh;
+    }
+    :where(#moviesGrid) {
+      min-height: 1200px;
+    }
+
     @keyframes hypnoDrift {
       from { transform: translate(-50%, -50%) rotate(0deg) scale(1.08); }
       to   { transform: translate(-50%, -50%) rotate(360deg) scale(1.08); }
@@ -99,7 +100,7 @@
 
   <!-- ==================== FIXED SUBTLE HYPNOTIC SPIRAL BACKGROUND ==================== -->
   <div class="hypno-bg-canvas" aria-hidden="true">
-    <svg class="hypno-bg-spiral" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <svg class="hypno-bg-spiral" width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
         <radialGradient id="hypnoSpiralGrad" cx="50%" cy="50%" r="50%">
           <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.45" />
@@ -143,7 +144,7 @@
         title="Reset to full catalog"
       >
         <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-hypno-violet to-indigo-700 flex items-center justify-center shadow-lg shadow-hypno-violet/25 group-hover:scale-105 transition-transform">
-          <svg class="w-5 h-5 text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <svg class="w-5 h-5 text-white" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <path d="M12 12c0-1.1.9-2 2-2s2 .9 2 2c0 2.2-1.8 4-4 4s-4-1.8-4-4c0-3.3 2.7-6 6-6s6 2.7 6 6c0 4.4-3.6 8-8 8s-8-3.6-8-8c0-5.5 4.5-10 10-10" />
           </svg>
         </div>
@@ -156,7 +157,7 @@
       <!-- Center: Global Search Input -->
       <div class="flex-1 max-w-xl relative">
         <span class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-slate-400">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="w-4 h-4" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <circle cx="11" cy="11" r="8" />
             <path d="m21 21-4.35-4.35" stroke-linecap="round" />
           </svg>
@@ -211,7 +212,7 @@
           title="Import/Export CSV & Auto-Fetch Posters"
           class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-xl bg-obsidian-surface/90 border border-obsidian-border hover:border-hypno-violet/70 text-slate-200 text-xs font-semibold transition-colors"
         >
-          <svg class="w-3.5 h-3.5 text-hypno-violetSoft" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="w-3.5 h-3.5 text-hypno-violetSoft" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <span class="hidden sm:inline">Tools / CSV</span>
@@ -286,7 +287,7 @@
           type="button"
           class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-obsidian-surface/85 backdrop-blur-md border border-obsidian-border text-sm font-semibold text-white hover:border-hypno-violet transition-colors"
         >
-          <svg class="w-4 h-4 text-hypno-violetSoft" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <svg class="w-4 h-4 text-hypno-violetSoft" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path d="M3 4h18l-7 8v6l-4 2v-8L3 4z" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <span>Filters</span>
@@ -1920,7 +1921,7 @@
         return `
           <div class="relative ${heightClass} w-full rounded-xl overflow-hidden bg-gradient-to-br ${theme.gradient} border border-white/10 flex flex-col items-center justify-center p-4 text-center select-none">
             <!-- Hypnotic Spiral Fallback (visible when no poster URL or if image fails) -->
-            <svg class="w-24 h-24 ${theme.spiral} ${blurClass}" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+            <svg class="w-24 h-24 ${theme.spiral} ${blurClass}" width="96" height="96" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
               <path d="M50 50c0-5 4-9 9-9s9 4 9 9c0 10-8 18-18 18s-18-8-18-18c0-15 12-27 27-27s27 12 27 27c0 20-16 36-36 36S14 70 14 50c0-25 20-45 45-45" />
             </svg>
 
@@ -1928,7 +1929,10 @@
               <img
                 src="${escapeHtml(movie.poster_url)}"
                 alt="${escapeHtml(movie.title)} (${movie.release_year}) movie poster"
+                width="500"
+                height="750"
                 loading="lazy"
+                decoding="async"
                 onerror="this.style.display='none'"
                 class="absolute inset-0 w-full h-full object-cover z-10 ${blurClass} group-hover:scale-105 transition-transform duration-300"
               />
